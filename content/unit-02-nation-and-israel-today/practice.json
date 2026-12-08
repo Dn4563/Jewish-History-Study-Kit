@@ -1,0 +1,600 @@
+{
+ "sections": [
+  {
+   "name": "Practice Set: after Test 1",
+   "mode": "practice",
+   "tips": [
+    "Read every choice before you pick: the test asks for the BEST-supported answer, not just one that is true.",
+    "After you answer, read the explanation even if you were right."
+   ],
+   "questions": [
+    {
+     "id": "N1-1",
+     "type": "mcq",
+     "skill": "Nation and country",
+     "topic": "Nation and country",
+     "stem": "Which statement is best supported by your paper's three sources?",
+     "options": [
+      "A nation and a country always mean the same thing",
+      "A country can never contain more than one nation",
+      "A people can be a nation with no land",
+      "Land is the first thing that makes a nation"
+     ],
+     "ans": 2,
+     "exp": "Nation = shared identity; country = government over land.",
+     "why": [
+      "VOA says that's only one everyday meaning.",
+      "Your paper says a country can have many nations.",
+      "",
+      "Shared identity comes first; land can come last."
+     ]
+    },
+    {
+     "id": "N1-2",
+     "type": "mcq",
+     "skill": "Nation and country",
+     "topic": "Nation and country",
+     "stem": "Which piece of evidence BEST shows that Israel was a nation before it was a country?",
+     "options": [
+      "Pharaoh feared the Israelites were too numerous",
+      "Yehoshua led them across the Jordan",
+      "At Sinai, landless, they were 'a holy nation'",
+      "Avraham was promised he'd become a great nation"
+     ],
+     "ans": 2,
+     "exp": "Laws, mission and the name 'nation', all before any territory.",
+     "why": [
+      "That shows a large people, not a nation with laws.",
+      "That's when they gained land, the country stage.",
+      "",
+      "A promise isn't evidence the nation existed yet."
+     ]
+    },
+    {
+     "id": "N1-3",
+     "type": "mcq",
+     "skill": "Nation and country",
+     "topic": "Nation and country",
+     "stem": "A student argues: 'The Israelites only became a nation when they entered the land.' Which is the strongest counterevidence?",
+     "options": [
+      "The Mishkan was carried through the wilderness",
+      "Deuteronomy 27, still in the desert: 'This day you have become the people'",
+      "Joseph's bones were carried out of Egypt to be buried in the promised land",
+      "Manna fell every day for forty years in the desert"
+     ],
+     "ans": 1,
+     "exp": "The Torah calls them a people before they cross the Jordan.",
+     "why": [
+      "True, but it doesn't directly name them a people or nation.",
+      "",
+      "That shows a promise kept, not nationhood.",
+      "Survival in the desert doesn't show nationhood."
+     ]
+    },
+    {
+     "id": "N1-4",
+     "type": "mcq",
+     "skill": "Nation and country",
+     "topic": "Nation and country",
+     "stem": "Which group is best described as a nation-state?",
+     "options": [
+      "A people with a shared identity that governs its own country",
+      "Several peoples sharing one government with no common identity",
+      "A people living spread across several countries",
+      "An empire ruling distant territories"
+     ],
+     "ans": 0,
+     "exp": "One nation + its own state.",
+     "why": [
+      "",
+      "That's a country with many nations, not a nation-state.",
+      "That's a nation with no country of its own.",
+      "Ruling others isn't one nation governing itself."
+     ]
+    },
+    {
+     "id": "N1-5",
+     "type": "mcq",
+     "skill": "Election",
+     "topic": "Election",
+     "stem": "At 9:50 p.m. on election day, 33% of polling stations were counted and exit polls had just come out. Which conclusion is best supported?",
+     "options": [
+      "Likud had officially won the election by then",
+      "It was a partial count plus a forecast",
+      "No votes had been counted at all yet",
+      "The final seat totals were already certain"
+     ],
+     "ans": 1,
+     "exp": "Partial count + forecast; not final.",
+     "why": [
+      "A partial count isn't a final result.",
+      "",
+      "A third of stations were counted.",
+      "Most stations and double-envelope votes were still out."
+     ]
+    },
+    {
+     "id": "N1-6",
+     "type": "mcq",
+     "skill": "Election",
+     "topic": "Election",
+     "stem": "Both Likud (27 seats) and Yashar (21) wanted to govern. What actually decides which leader forms the government?",
+     "options": [
+      "Which party won the most seats",
+      "Who can gather 61 seats of support",
+      "Which leader served in the military",
+      "Which party JTA ranked highest in its polls"
+     ],
+     "ans": 1,
+     "exp": "A government needs a 61-seat majority.",
+     "why": [
+      "The largest party isn't automatically the government.",
+      "",
+      "Service record doesn't decide it.",
+      "Polls are estimates; seats and coalitions decide."
+     ]
+    },
+    {
+     "id": "N1-7",
+     "type": "mcq",
+     "skill": "Election",
+     "topic": "Election",
+     "stem": "Your coalition reached 73 seats. Which is the BEST reason it might still fail?",
+     "options": [
+      "Its key partner ruled out sitting with Netanyahu",
+      "It's above 61 seats, so it's too large to govern",
+      "It contains more than five parties",
+      "Shas and UTJ have too few seats"
+     ],
+     "ans": 0,
+     "exp": "Yashar's red line, plus draft and court disputes.",
+     "why": [
+      "",
+      "Being above 61 is the goal, not a problem.",
+      "Nothing caps the number of partners.",
+      "Their 13 seats help reach 61."
+     ]
+    },
+    {
+     "id": "N1-8",
+     "type": "mcq",
+     "skill": "Election",
+     "topic": "Election",
+     "stem": "Without Yashar's 21 seats, the Netanyahu bloc has 52. What does this show about small differences in seats?",
+     "options": [
+      "Small parties never matter in Israel",
+      "The largest party can govern alone at 52",
+      "Seats can be moved between parties after counting",
+      "A few seats can decide if a government forms"
+     ],
+     "ans": 3,
+     "exp": "61 is a hard line; every seat counts.",
+     "why": [
+      "The opposite: the seats they hold can decide it.",
+      "52 is short of 61.",
+      "Seats come only from votes.",
+      ""
+     ]
+    },
+    {
+     "id": "N1-9",
+     "type": "mcq",
+     "skill": "Parties",
+     "topic": "Parties",
+     "stem": "Which pair of parties would MOST likely clash over Haredi military service?",
+     "options": [
+      "Yisrael Beiteinu and United Torah Judaism",
+      "Shas and United Torah Judaism",
+      "Likud and Otzma Yehudit, both in Netanyahu's bloc",
+      "Hadash-Ta'al-Balad and Ra'am"
+     ],
+     "ans": 0,
+     "exp": "Liberman opposes exemptions; UTJ defends Torah study instead of service.",
+     "why": [
+      "",
+      "Both want Haredi exemptions kept.",
+      "Both are in Netanyahu's bloc; draft isn't their split.",
+      "Both are Arab parties; the Haredi draft isn't their core issue."
+     ]
+    },
+    {
+     "id": "N1-10",
+     "type": "mcq",
+     "skill": "Parties",
+     "topic": "Parties",
+     "stem": "Which party's history BEST shows that joining a rival's government can be risky?",
+     "options": [
+      "Likud",
+      "Ra'am",
+      "Blue and White",
+      "United Torah Judaism"
+     ],
+     "ans": 2,
+     "exp": "Gantz joined, then resigned, and his support collapsed.",
+     "why": [
+      "Likud has led the government since 2022.",
+      "Its 2021 move made history; the sources don't say it collapsed.",
+      "",
+      "It has stayed a loyal coalition partner."
+     ]
+    },
+    {
+     "id": "N1-11",
+     "type": "mcq",
+     "skill": "Parties",
+     "topic": "Parties",
+     "stem": "Amcha Yisrael is right-wing and rules out a Palestinian state. Why might its success still help the center-left?",
+     "options": [
+      "It promised to join the Democrats after the vote",
+      "It could split the right-wing vote",
+      "It supports civil marriage",
+      "It will refuse to take its seats"
+     ],
+     "ans": 1,
+     "exp": "Analysts warn right-wing votes may be divided.",
+     "why": [
+      "No source says so; it's right-wing.",
+      "",
+      "That's a Democrats goal.",
+      "Nothing in the sources says so."
+     ]
+    },
+    {
+     "id": "N1-12",
+     "type": "mcq",
+     "skill": "Chanukah",
+     "topic": "Chanukah",
+     "stem": "The reading connects the Maccabees and the Posner family. Which is the strongest link?",
+     "options": [
+      "Both fought armed battles against an occupying army",
+      "Both lived under Greek rule",
+      "Both built new synagogues",
+      "Both resisted pressure to give up or hide Judaism"
+     ],
+     "ans": 3,
+     "exp": "Same choice, 2,000 years apart.",
+     "why": [
+      "Only the Maccabees fought; the Posners lit a menorah.",
+      "The Posners lived in Germany before the Holocaust.",
+      "Neither story is about building.",
+      ""
+     ]
+    },
+    {
+     "id": "N1-13",
+     "type": "mcq",
+     "skill": "Chanukah",
+     "topic": "Chanukah",
+     "stem": "How does lighting Chanukah candles on the same nights worldwide support the idea of a nation without one country?",
+     "options": [
+      "Shared practice ties Jews across borders",
+      "It shows every Jew lives in the same country",
+      "It proves a nation needs its own government",
+      "It shows holidays replaced the covenant"
+     ],
+     "ans": 0,
+     "exp": "Same ritual, same nights, many countries: one nation.",
+     "why": [
+      "",
+      "Jews live in many countries.",
+      "The point is the reverse.",
+      "Holidays build on history; they don't replace the covenant."
+     ]
+    },
+    {
+     "id": "N1-14",
+     "type": "mcq",
+     "skill": "Chanukah",
+     "topic": "Chanukah",
+     "stem": "Which official's message is MOST about passing tradition to the next generation?",
+     "options": [
+      "Simcha Eichenstein",
+      "The Posner family",
+      "Judah the Maccabee",
+      "Sam Berger"
+     ],
+     "ans": 3,
+     "exp": "Berger: add light each night and hand down the mesorah.",
+     "why": [
+      "His message is bravery and fighting hatred.",
+      "They're the story, not one of the officials.",
+      "Not one of the officials in the reading.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Midterm short answers",
+   "mode": "practice",
+   "tips": [
+    "These are written like the hard short answers on the midterm: answer every part in 2 to 4 sentences with specific evidence.",
+    "Then check against the model and the checklist, and mark each part yourself (or grade with Gemini)."
+   ],
+   "questions": [
+    {
+     "id": "JS8",
+     "type": "saq",
+     "topic": "Nation and country",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain the difference between a nation and a country.",
+       "model": "A nation is a group of people who share an identity: a common history, culture and language. A country is a political unit with its own government, borders and independence. So a nation is about who the people are, and a country is about who governs a piece of land.",
+       "earns": "You say a nation is shared identity (history, culture, language) and a country is government over land (borders, sovereignty).",
+       "check": [
+        [
+         "identity",
+         "history",
+         "culture",
+         "language"
+        ],
+        [
+         "government",
+         "govern",
+         "borders",
+         "sovereign",
+         "independence"
+        ]
+       ],
+       "checkLabels": [
+        "Nation: shared identity",
+        "Country: government or borders"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Using one event from the Torah, explain why the Jewish people could be called a nation before they had a country.",
+       "model": "At Sinai, the Israelites received the Torah and were called 'a kingdom of priests and a holy nation,' while they were still in the desert with no land. They had shared laws, a mission and a leader, so they were already a nation. They only became a country after entering the land under Yehoshua.",
+       "earns": "You use Sinai (or Deuteronomy 27, or the Exodus) and show they had laws or identity but no land yet.",
+       "check": [
+        [
+         "sinai",
+         "deuteronomy",
+         "exodus"
+        ],
+        [
+         "no land",
+         "without land",
+         "desert",
+         "wilderness",
+         "before entering"
+        ]
+       ],
+       "checkLabels": [
+        "Names a pre-land event",
+        "Shows they had no land yet"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS9",
+     "type": "saq",
+     "topic": "Election",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain why the party with the most seats in the 2026 election did not automatically form the government.",
+       "model": "Likud won the most seats, 27, but a government needs the support of 61 of the 120 Knesset members. No party has ever won 61 alone, so Likud needed coalition partners. The leader who can build a 61-seat coalition governs, not simply the largest party.",
+       "earns": "You explain that a government needs 61 seats and the largest party had far fewer, so it needed a coalition.",
+       "check": [
+        [
+         "61",
+         "majority"
+        ],
+        [
+         "coalition",
+         "partners"
+        ]
+       ],
+       "checkLabels": [
+        "Names the 61-seat majority",
+        "Explains the need for a coalition"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain why a coalition that adds up to 61 or more seats might still be impossible to form. Use one specific example from 2026.",
+       "model": "A coalition can work on paper but fail in practice because leaders rule each other out. For example, a coalition of Likud and Yashar reaches 73 seats, but Eisenkot said Yashar won't sit with Netanyahu. Without Yashar's 21 seats the rest has only 52, so the coalition fails.",
+       "earns": "You name a red line (Eisenkot and Netanyahu, Bennett and Netanyahu, or Eisenkot and Ra'am) and explain why it blocks the coalition.",
+       "check": [
+        [
+         "rule",
+         "red line",
+         "won't sit",
+         "will not sit",
+         "refuse"
+        ],
+        [
+         "eisenkot",
+         "bennett",
+         "yashar",
+         "beyachad"
+        ]
+       ],
+       "checkLabels": [
+        "Explains ruled-out partners",
+        "Gives a 2026 example"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Evaluate the claim: 'Polls on election day showed who won the election.' Use evidence from the tracker.",
+       "model": "The claim is not supported. At 3 p.m., JTA's numbers were a poll of polls with no votes counted, and the evening exit polls disagreed, giving Netanyahu's bloc anywhere from 51 to 62 seats. Only the counted votes are results, and even then double-envelope votes could still move a seat.",
+       "earns": "You reject the claim and contrast polls or exit polls (estimates that disagreed) with counted votes.",
+       "check": [
+        [
+         "estimate",
+         "projection",
+         "disagree",
+         "51 to 62",
+         "no votes"
+        ],
+        [
+         "count",
+         "counted"
+        ]
+       ],
+       "checkLabels": [
+        "Shows polls are estimates",
+        "Contrasts them with counted votes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS10",
+     "type": "saq",
+     "topic": "Parties",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Identify two parties that disagree about military service for Haredi (ultra-Orthodox) men and explain their positions.",
+       "model": "Yisrael Beiteinu, led by Liberman, opposes letting the ultra-Orthodox avoid military service and opposes funding for them. United Torah Judaism wants Haredi men to be able to study Torah in religious schools instead of serving. So one party wants everyone to serve, and the other wants an exemption for Torah study.",
+       "earns": "You name a party for universal service (Yisrael Beiteinu, Yashar, Beyachad, the Reservists, Amcha Yisrael, the Democrats) and one for exemptions (Shas or UTJ), with each position.",
+       "check": [
+        [
+         "yisrael beiteinu",
+         "yashar",
+         "beyachad",
+         "reservists",
+         "amcha",
+         "democrats"
+        ],
+        [
+         "shas",
+         "united torah",
+         "utj"
+        ]
+       ],
+       "checkLabels": [
+        "Names a pro-service party",
+        "Names a pro-exemption party"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain how Israel's many parties reflect the diversity of its voters.",
+       "model": "Israel has parties for very different groups: Shas for Sephardi and Mizrahi religious Jews, UTJ for Ashkenazi Haredim, Yisrael Beiteinu for Russian-speaking and secular voters, and Ra'am and Hadash-Ta'al-Balad for Arab citizens. Because seats are shared out by vote, each group's views on religion, security and the economy can get their own party in the Knesset.",
+       "earns": "You name at least two parties tied to different groups (religious, ethnic, language, Arab) and link this to the proportional system.",
+       "check": [
+        [
+         "shas",
+         "utj",
+         "united torah",
+         "yisrael beiteinu",
+         "ra'am",
+         "hadash"
+        ],
+        [
+         "vote",
+         "proportional",
+         "threshold",
+         "seats"
+        ]
+       ],
+       "checkLabels": [
+        "Names parties for different groups",
+        "Links it to how seats are given"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS11",
+     "type": "saq",
+     "topic": "Chanukah",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain what the Maccabees and the Posner family have in common, even though they lived centuries apart.",
+       "model": "The Maccabees rebelled against the Greek rulers over 2,000 years ago so Jews could freely practice Judaism. Shortly before the Holocaust, the Posner family placed their menorah in a window facing a Nazi flag. Both stood up for their Judaism against a powerful force that wanted Jews to disappear or give up their religion.",
+       "earns": "You describe both stories and name the common thread: standing up for Judaism against a powerful force.",
+       "check": [
+        [
+         "greek",
+         "greeks"
+        ],
+        [
+         "nazi",
+         "posner"
+        ],
+        [
+         "stand",
+         "stood",
+         "refuse",
+         "brave",
+         "resist"
+        ]
+       ],
+       "checkLabels": [
+        "Maccabees vs. the Greeks",
+        "The Posner menorah",
+        "The shared choice"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain how celebrating Jewish holidays helps preserve a sense of nationhood, even though Jews live in many different countries.",
+       "model": "Holidays turn history into a lived experience: families say the same blessings and light the menorah as Jews have for centuries. Since Jews around the world light on the same nights, the holiday connects them to their past and to each other. That keeps a shared identity, the core of a nation, alive without one country.",
+       "earns": "You show a holiday links Jews to the past and to each other worldwide, and connect that to nationhood without one country.",
+       "check": [
+        [
+         "history",
+         "past",
+         "centuries",
+         "generation"
+        ],
+        [
+         "world",
+         "countries",
+         "each other",
+         "same nights"
+        ]
+       ],
+       "checkLabels": [
+        "Links to shared history",
+        "Links Jews across countries"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS12",
+     "type": "saq",
+     "topic": "Nation and country",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Your paper says a country can have many nations. Using the 2026 election, give evidence that Israel is a country with more than one national or ethnic group.",
+       "model": "Israel's election included Arab parties such as Ra'am and Hadash-Ta'al-Balad, which represent Arab Israeli citizens, alongside many Jewish parties. Arab parties held about 18 seats in the count. So Israel is one country whose citizens include more than one nation.",
+       "earns": "You use the Arab parties (Ra'am or Hadash-Ta'al-Balad) as evidence that Israel's citizens include more than one people.",
+       "check": [
+        [
+         "ra'am",
+         "hadash",
+         "arab"
+        ],
+        [
+         "citizen",
+         "voters",
+         "seats"
+        ]
+       ],
+       "checkLabels": [
+        "Names the Arab parties",
+        "Ties them to citizens or seats"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

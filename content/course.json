@@ -14,6 +14,33 @@
       "title": "Avraham to Nation",
       "blurb": "Avraham and the covenant, the family tree, Egypt and becoming a nation, antisemitism and evaluating claims, Israel's mandate and government, and how traditions develop.",
       "learnMix": true
+    },
+    {
+      "id": "u2",
+      "dir": "unit-02-nation-and-israel-today",
+      "label": "After Test 1",
+      "title": "Nation, Israel's 2026 Election and Chanukah",
+      "blurb": "Nation vs. country, how Israel became a nation before it had a country, the 2026 election results and every party, and what Chanukah teaches about Jewish identity today.",
+      "learnMix": true,
+      "recall": true
     }
-  ]
+  ],
+  "midterm": {
+    "date": "2026-12-16",
+    "time": "12:30",
+    "mins": 90,
+    "mc": 45,
+    "mcPer": {
+      "u1": 33,
+      "u2": 12
+    },
+    "saq": 10,
+    "units": [
+      "u1",
+      "u2"
+    ],
+    "format": "45 multiple choice and 10 hard short answers",
+    "note": "Like Test 1: expect to use evidence and apply ideas, not repeat definitions. Short answers: 2 to 4 sentences each, with specific evidence.",
+    "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length (90 minutes used) and which units are covered VERIFY."
+  }
 }

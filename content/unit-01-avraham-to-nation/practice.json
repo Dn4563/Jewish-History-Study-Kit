@@ -2063,6 +2063,407 @@
      "src": "WWS"
     }
    ]
+  },
+  {
+   "name": "Midterm short answers",
+   "mode": "practice",
+   "tips": [
+    "These are written like the hard short answers on the midterm: answer every part in 2 to 4 sentences with specific evidence.",
+    "Then check against the model and the checklist, and mark each part yourself (or grade with Gemini)."
+   ],
+   "questions": [
+    {
+     "id": "JS1",
+     "type": "saq",
+     "topic": "Avraham",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain why the course begins Jewish history with Avraham rather than with earlier figures.",
+       "model": "The course begins with Avraham because the covenant begins with him. G-d makes a two-way covenant with Avraham and gives its sign, brit milah, which your notes say makes him the first Jew. Earlier figures believed in G-d, but belief alone doesn't make someone Jewish; the covenant with its obligations does.",
+       "earns": "You connect the start to the covenant (or brit milah) beginning with Avraham, not just to his belief.",
+       "check": [
+        [
+         "covenant",
+         "brit"
+        ],
+        [
+         "belief alone",
+         "not enough",
+         "obligation",
+         "first jew"
+        ]
+       ],
+       "checkLabels": [
+        "Names the covenant",
+        "Explains why belief alone isn't the start"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Genesis 12:4 says only that Avraham went as G-d commanded. Explain what his response suggests, and why it does not prove it.",
+       "model": "His quick departure without any questions suggests trust in G-d or obedience. But the text never tells us what he was thinking, so we can only infer his reasons. It suggests faith but does not prove it, because the Torah is silent about his inner motives.",
+       "earns": "You name what it suggests (trust, faith, obedience) and say the text doesn't state his reasons, so it's an inference.",
+       "check": [
+        [
+         "trust",
+         "faith",
+         "obedience",
+         "obedient",
+         "obey",
+         "obeyed"
+        ],
+        [
+         "silent",
+         "doesn't say",
+         "does not say",
+         "never tells",
+         "infer",
+         "inner"
+        ]
+       ],
+       "checkLabels": [
+        "What it suggests",
+        "Why it isn't proof"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS2",
+     "type": "saq",
+     "topic": "Avraham",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Compare Avraham's response to G-d over Sodom with his response at the Akeida.",
+       "model": "Over Sodom, Avraham argues with G-d, asking 'Shall not the Judge of all the earth do justice?' to save strangers. At the Akeida he does not argue at all: he answers 'Here I am,' rises early and goes to offer his own son. So he challenges G-d for others but obeys silently when it is his own child.",
+       "earns": "You describe both: he argues for Sodom and obeys without argument at the Akeida.",
+       "check": [
+        [
+         "sodom",
+         "argue",
+         "challenge",
+         "justice"
+        ],
+        [
+         "akeida",
+         "son",
+         "yitzchak",
+         "isaac"
+        ],
+        [
+         "silent",
+         "does not argue",
+         "doesn't argue",
+         "obey",
+         "obeys",
+         "obeyed",
+         "here i am"
+        ]
+       ],
+       "checkLabels": [
+        "Sodom: he argues",
+        "Names the Akeida",
+        "Akeida: he obeys"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Using two of the five stories, explain why 'chosen' might mean responsibility rather than perfection.",
+       "model": "In the Hagar story, Avraham lets Sarai treat her servant harshly and the servant flees, which is not perfect. Yet he still stands up for justice over Sodom and is the one G-d chooses. Being chosen gives him responsibility and obligations, like teaching righteousness and justice to his household, not a promise that he will be flawless.",
+       "earns": "You use two stories (one showing a flaw) and conclude that chosenness is about obligations, not being perfect.",
+       "check": [
+        [
+         "hagar",
+         "lot",
+         "sodom",
+         "akeida",
+         "haran"
+        ],
+        [
+         "responsibility",
+         "responsibilities",
+         "responsible",
+         "obligation",
+         "duty"
+        ],
+        [
+         "perfect",
+         "flaw",
+         "mistake"
+        ]
+       ],
+       "checkLabels": [
+        "Uses specific stories",
+        "Chosen = responsibility",
+        "Not perfection"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS3",
+     "type": "saq",
+     "topic": "Covenant",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain what makes a covenant different from a command and from a simple deal.",
+       "model": "A command obligates only the one who obeys, but a covenant obligates both sides: Avraham must leave his home and trust G-d, and G-d promises a great nation, blessing and land. It is also not a one-time deal, because it is an ongoing relationship passed down through the generations.",
+       "earns": "You show it's two-sided (vs. a command) and ongoing across generations (vs. a deal).",
+       "check": [
+        [
+         "both sides",
+         "two-way",
+         "both"
+        ],
+        [
+         "ongoing",
+         "generations",
+         "passed down",
+         "descendants"
+        ]
+       ],
+       "checkLabels": [
+        "Two-sided, unlike a command",
+        "Ongoing, unlike a deal"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Explain how the covenant changes from Avraham to Mount Sinai.",
+       "model": "Avraham accepted the covenant as one person, and it passed down through his family, mostly as promises of descendants and land. At Sinai the whole people accepted it together, with conditions: 'if you obey My voice and keep My covenant.' They answered 'Naaseh v'Nishmah' with one voice, so it became a national covenant.",
+       "earns": "You contrast an individual covenant (Avraham) with a national, conditional one accepted together (Sinai).",
+       "check": [
+        [
+         "individual",
+         "one person",
+         "family"
+        ],
+        [
+         "whole people",
+         "together",
+         "one voice",
+         "nation"
+        ],
+        [
+         "if you obey",
+         "condition",
+         "naaseh"
+        ]
+       ],
+       "checkLabels": [
+        "Avraham: individual",
+        "Sinai: the whole people",
+        "Conditions or Naaseh v'Nishmah"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS4",
+     "type": "saq",
+     "topic": "Family to Nation",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain the cause-and-effect chain that led the new Pharaoh to see the Israelites as a threat.",
+       "model": "Yaakov's household of 70 settled in Goshen, prospered and multiplied until 'the land was filled with them.' A new king arose who did not know Joseph, so their past help to Egypt was forgotten. He saw them as too numerous and feared that in a war they might join Egypt's enemies.",
+       "earns": "You link growth (70 to a multitude) and the new king who didn't know Joseph to his fear they would join enemies.",
+       "check": [
+        [
+         "numerous",
+         "multiplied",
+         "grew",
+         "growth",
+         "filled"
+        ],
+        [
+         "did not know joseph",
+         "didn't know joseph",
+         "new king",
+         "new pharaoh"
+        ],
+        [
+         "enemies",
+         "war",
+         "disloyal"
+        ]
+       ],
+       "checkLabels": [
+        "Population growth",
+        "A new king who forgot Joseph",
+        "Fear they'd join enemies"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "The Israelites became a nation gradually. Defend this claim with two events and what each added.",
+       "model": "No single event gave them everything a nation needs. Leaving Egypt gave them freedom and a shared experience, and receiving the Ten Commandments at Sinai gave them shared laws and responsibilities. Later, entering the land gave them a homeland, so nationhood was built step by step.",
+       "earns": "You use two events from Lesson 2.3 and say what each added (freedom, law, worship, land).",
+       "check": [
+        [
+         "egypt",
+         "exodus",
+         "sea",
+         "manna",
+         "commandments",
+         "sinai",
+         "mishkan",
+         "land",
+         "jordan"
+        ],
+        [
+         "freedom",
+         "law",
+         "worship",
+         "homeland",
+         "land"
+        ]
+       ],
+       "checkLabels": [
+        "Names events",
+        "Says what each added"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS5",
+     "type": "saq",
+     "topic": "Antisemitism",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain the difference between criticism of a government and antisemitism, and give an example of each.",
+       "model": "Criticizing a government or its policy targets what it does, like objecting to a law the Knesset passed. Antisemitism is hostility toward Jews because they are Jewish, like blaming all Jews for that law. The first judges a policy; the second attacks people for their identity.",
+       "earns": "You define antisemitism as hostility to Jews as Jews and contrast it with criticizing a policy, with an example of each.",
+       "check": [
+        [
+         "policy",
+         "government",
+         "law"
+        ],
+        [
+         "hostility",
+         "hostile",
+         "because they are jewish",
+         "as jews"
+        ]
+       ],
+       "checkLabels": [
+        "Criticism targets a policy",
+        "Antisemitism targets Jews as Jews"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "A post says, 'Everyone from that group supports extremism.' Explain how you would evaluate this claim.",
+       "model": "This is an overgeneralization: it stretches something about some members of a group to all of them. I would ask who made the claim, what evidence they give, and whether it applies to all or only some. Even if a small group, like 0.1%, supports extremism, that doesn't make the claim true of everyone.",
+       "earns": "You name overgeneralization and use the questions: who said it, what evidence, all or only some.",
+       "check": [
+        [
+         "overgeneralization",
+         "overgeneralizing",
+         "overgeneralize",
+         "all of them",
+         "everyone"
+        ],
+        [
+         "evidence",
+         "who made",
+         "source"
+        ],
+        [
+         "some",
+         "small group",
+         "0.1"
+        ]
+       ],
+       "checkLabels": [
+        "Names overgeneralization",
+        "Asks for evidence or the source",
+        "All vs. some"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS6",
+     "type": "saq",
+     "topic": "Israel",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain one advantage and one disadvantage of Israel's coalition system.",
+       "model": "An advantage is that smaller and minority parties gain influence, because larger parties need their seats to reach 61. A disadvantage is that coalitions can be fragile: if a partner withdraws, the government can fall and new elections may follow.",
+       "earns": "You give the pro (small parties matter) and the con (fragile; the government can fall).",
+       "check": [
+        [
+         "small",
+         "minority"
+        ],
+        [
+         "fragile",
+         "fall",
+         "collapse",
+         "new election"
+        ]
+       ],
+       "checkLabels": [
+        "Pro: small parties matter",
+        "Con: fragile coalitions"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "JS7",
+     "type": "saq",
+     "topic": "Traditions",
+     "lead": "Answer each part in 2 to 4 sentences.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Explain how a Jewish tradition develops, using Rosh Hashanah customs as evidence.",
+       "model": "A tradition grows from the Torah through rabbinic interpretation into custom: apples and honey for a sweet year dates only to medieval sources from the 1300s. Communities share the core hope for a good year but express it locally, so Turkish Jews in Izmir dipped apples in sugar, and for Ethiopian Jews these customs were not central.",
+       "earns": "You show the path from Torah to interpretation to custom, and that communities keep a common core in local forms.",
+       "check": [
+        [
+         "apples",
+         "honey"
+        ],
+        [
+         "medieval",
+         "1300s",
+         "interpretation",
+         "rabbinic"
+        ],
+        [
+         "local",
+         "izmir",
+         "turkish",
+         "beta israel",
+         "ethiopian",
+         "community"
+        ]
+       ],
+       "checkLabels": [
+        "A Rosh Hashanah custom",
+        "Develops over time",
+        "Local forms of a shared core"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

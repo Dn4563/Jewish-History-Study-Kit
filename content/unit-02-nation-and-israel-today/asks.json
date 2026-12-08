@@ -1,0 +1,1031 @@
+{
+ "Nation": [
+  {
+   "q": "A group shares one language, history and holidays, but lives across three countries and governs none of them. By your paper's definitions, what are they?",
+   "right": "A nation without a country",
+   "wrong": [
+    [
+     "A country",
+     "A country needs its own government and borders; they have neither."
+    ],
+    [
+     "A nation-state",
+     "A nation-state is one nation with its own country."
+    ],
+    [
+     "Not a nation, since they have no land",
+     "A nation is defined by shared identity; land is not required."
+    ]
+   ],
+   "exp": "Shared identity makes a nation; governing land would make a country."
+  }
+ ],
+ "Country (state)": [
+  {
+   "q": "Which detail shows a place is a country, not only a nation?",
+   "right": "It has its own government and borders",
+   "wrong": [
+    [
+     "Its people share one language",
+     "A shared language marks a nation, not a country."
+    ],
+    [
+     "Its people tell one common history",
+     "Shared history is part of a nation's identity."
+    ],
+    [
+     "Most of its people keep the same holidays and customs",
+     "Shared culture marks a nation; a country is about who governs."
+    ]
+   ],
+   "exp": "Government, borders and independence make a country."
+  }
+ ],
+ "Sovereignty": [
+  {
+   "q": "A territory has its own laws and borders but is ruled by an empire far away. Which part of being a country does it lack?",
+   "right": "Sovereignty",
+   "wrong": [
+    [
+     "A shared culture",
+     "Culture belongs to the nation, not the country."
+    ],
+    [
+     "Defined borders",
+     "It already has borders."
+    ],
+    [
+     "A common language and history",
+     "Those are parts of a nation's identity."
+    ]
+   ],
+   "exp": "Being ruled from outside means it is not independent."
+  }
+ ],
+ "Nation-state": [
+  {
+   "q": "Which is the best example of a nation-state?",
+   "right": "One people governing its own country",
+   "wrong": [
+    [
+     "Many peoples sharing one government equally",
+     "That is a country with many nations."
+    ],
+    [
+     "One people spread across several countries",
+     "That is a nation without its own country."
+    ],
+    [
+     "A government whose citizens share no common identity",
+     "With no shared identity there is no single nation."
+    ]
+   ],
+   "exp": "One nation plus its own state."
+  }
+ ],
+ "Identity vs. government": [
+  {
+   "q": "A student says 'nation' and 'country' always mean the same thing. What is the best reply?",
+   "right": "Not always: one is identity, one is government",
+   "wrong": [
+    [
+     "Yes, since every nation has exactly one country",
+     "A nation can exist without a country, and a country can hold many nations."
+    ],
+    [
+     "No, because a country has no people in it",
+     "A country has people; it is defined by its government and borders."
+    ],
+    [
+     "Yes, both mean a group living near each other",
+     "Living close together is not a shared identity."
+    ]
+   ],
+   "exp": "Same in everyday speech sometimes, but not in meaning."
+  }
+ ],
+ "Two meanings of 'nation'": [
+  {
+   "q": "In the sentence 'The president spoke to the whole nation on TV,' which meaning is used?",
+   "right": "Nation meaning the country",
+   "wrong": [
+    [
+     "Nation meaning a people without a country",
+     "Here it just means everyone in the country."
+    ],
+    [
+     "Nation meaning one extended family",
+     "A family is far smaller than a nation."
+    ],
+    [
+     "Nation meaning followers of one religion",
+     "Neither VOA meaning is about religion alone."
+    ]
+   ],
+   "exp": "Everyday speech uses it as a synonym for country."
+  }
+ ],
+ "Oxford's word 'considered'": [
+  {
+   "q": "Why does your paper say the word 'considered' matters in Oxford's definition?",
+   "right": "It separates the land from the people",
+   "wrong": [
+    [
+     "It shows the dictionary is unsure",
+     "It is about how you look at a country, not doubt."
+    ],
+    [
+     "It means a nation must own land",
+     "The point is the reverse: the people, not the land, are the nation."
+    ],
+    [
+     "It means every country holds exactly one nation",
+     "A country can hold many nations."
+    ]
+   ],
+   "exp": "Same place, seen as land (country) or as people (nation)."
+  }
+ ],
+ "Nation before a country": [
+  {
+   "q": "Which moment shows Israel was a nation but not yet a country?",
+   "right": "Sinai, in the desert with no land",
+   "wrong": [
+    [
+     "Entering the land under Yehoshua",
+     "With land and later kings, they then had a country."
+    ],
+    [
+     "Yaakov's household of 70 arriving in Egypt",
+     "That is still a family, not yet a nation."
+    ],
+    [
+     "G-d's promise to Avraham in Genesis 12",
+     "Then the nation and the land were only promises."
+    ]
+   ],
+   "exp": "At Sinai: laws, mission and the name 'holy nation', but no territory."
+  }
+ ],
+ "Stage 1: the promise to Avraham": [
+  {
+   "q": "At the covenant with Avraham, what does the Jewish people have?",
+   "right": "Only promises of nationhood and land",
+   "wrong": [
+    [
+     "A land but no nation yet",
+     "The land too is only promised."
+    ],
+    [
+     "Shared laws from Sinai and a portable sanctuary",
+     "Sinai and the Mishkan come generations later."
+    ],
+    [
+     "A nation but no land",
+     "There is only Avraham's family; the nation is promised."
+    ]
+   ],
+   "exp": "Stage 1 is all promise."
+  }
+ ],
+ "Stage 2: Egypt and the Exodus": [
+  {
+   "q": "Pharaoh calls them 'the people of the Children of Israel.' What does this show?",
+   "right": "Even outsiders saw them as one distinct people",
+   "wrong": [
+    [
+     "They already had their own country",
+     "They were slaves in Egypt with no land."
+    ],
+    [
+     "They were still only Yaakov's household",
+     "'People' means far more than one household."
+    ],
+    [
+     "They had already accepted the Torah's laws at Sinai",
+     "Sinai comes after the Exodus."
+    ]
+   ],
+   "exp": "Stage 2: a people, not yet a nation with laws or land."
+  }
+ ],
+ "Stage 3: Sinai": [
+  {
+   "q": "After Sinai, what did the Israelites still lack to be a country?",
+   "right": "Their own territory",
+   "wrong": [
+    [
+     "Shared laws",
+     "Sinai gave them laws."
+    ],
+    [
+     "A shared mission as a holy nation",
+     "'Kingdom of priests' is that mission."
+    ],
+    [
+     "A leader",
+     "Moshe led them."
+    ]
+   ],
+   "exp": "A country needs land and government over it."
+  }
+ ],
+ "Stage 4: entering the land": [
+  {
+   "q": "Which pair finally gave the nation a country?",
+   "right": "Land and, later, its own kings",
+   "wrong": [
+    [
+     "The Torah and the Mishkan",
+     "Those came in the desert, with no land."
+    ],
+    [
+     "Freedom and crossing the sea",
+     "Freedom came first, still with no land."
+    ],
+    [
+     "Avraham's promises and brit milah",
+     "Those are promises and a sign, not a state."
+    ]
+   ],
+   "exp": "Territory plus self-rule."
+  }
+ ],
+ "JTA": [
+  {
+   "q": "Why did the assignment use JTA as its source?",
+   "right": "It's rated least biased and highly factual",
+   "wrong": [
+    [
+     "It is run by an Israeli political party",
+     "It is professional journalism, not advocacy."
+    ],
+    [
+     "It is the official office that counts Israel's votes",
+     "It reports the count; it is not the election office."
+    ],
+    [
+     "It covers only right-wing parties",
+     "It covers a range of Jewish political views."
+    ]
+   ],
+   "exp": "Media Bias/Fact Check: least biased, high factual reporting, high credibility."
+  }
+ ],
+ "Polls vs. results": [
+  {
+   "q": "At 3 p.m. on election day, JTA showed Likud at 27 seats from a poll of polls. What is the best conclusion?",
+   "right": "Likud led the polls; no votes were counted yet",
+   "wrong": [
+    [
+     "Likud had officially won 27 Knesset seats by then",
+     "That was a projection; no votes were counted yet."
+    ],
+    [
+     "Likud would form the next government",
+     "27 is far short of 61."
+    ],
+    [
+     "The polls had turned out to be wrong",
+     "There was no count yet to compare them to."
+    ]
+   ],
+   "exp": "A projection from polls, updated before any votes were counted."
+  }
+ ],
+ "Exit polls": [
+  {
+   "q": "The exit polls gave Netanyahu's bloc anywhere from 51 to 62 seats. What does that spread show?",
+   "right": "They couldn't settle who reaches 61",
+   "wrong": [
+    [
+     "Netanyahu's bloc had clearly won a majority",
+     "Only one poll reached 62; the average was 54."
+    ],
+    [
+     "The vote count was already finished",
+     "Exit polls come out before the count."
+    ],
+    [
+     "Every exit poll agreed within a seat or two",
+     "A spread of 11 seats is real disagreement."
+    ]
+   ],
+   "exp": "A range that straddles 61 settles nothing."
+  }
+ ],
+ "No bloc reaches 61": [
+  {
+   "q": "With 79% counted: right bloc 53, Arab parties 18, left bloc 49. What follows?",
+   "right": "Coalition talks decide who governs",
+   "wrong": [
+    [
+     "Likud governs because it is the largest party",
+     "The largest party is not automatically the government."
+    ],
+    [
+     "The left bloc governs as the runner-up",
+     "49 is even further from 61."
+    ],
+    [
+     "A new election is held at once",
+     "First, leaders try to build a coalition."
+    ]
+   ],
+   "exp": "No camp has 61, so it comes down to negotiations."
+  }
+ ],
+ "Largest party in 2026": [
+  {
+   "q": "Likud had 27 seats, the most of any party. How many more seats does it need from partners for a majority?",
+   "right": "34",
+   "wrong": [
+    [
+     "33",
+     "61 − 27 = 34."
+    ],
+    [
+     "27",
+     "That is what it has, not what it needs."
+    ],
+    [
+     "61",
+     "That is the target, not the gap."
+    ]
+   ],
+   "exp": "61 − 27 = 34."
+  }
+ ],
+ "Runner-up in 2026": [
+  {
+   "q": "Why can the runner-up party still try to form a government?",
+   "right": "Whoever builds 61 seats governs",
+   "wrong": [
+    [
+     "The runner-up always becomes prime minister",
+     "No such rule: it depends on building 61."
+    ],
+    [
+     "Second place gets bonus seats",
+     "Seats come only from votes."
+    ],
+    [
+     "The largest party is barred from governing",
+     "Likud can govern if it reaches 61."
+    ]
+   ],
+   "exp": "The test is a 61-seat coalition."
+  }
+ ],
+ "Double-envelope votes": [
+  {
+   "q": "Why could the seat totals still shift after the regular count?",
+   "right": "Double-envelope votes were still uncounted",
+   "wrong": [
+    [
+     "Exit polls get added to the count",
+     "Exit polls are estimates; they are never counted."
+    ],
+    [
+     "The Knesset votes again on the final results",
+     "Voters decide the seats, not the Knesset."
+    ],
+    [
+     "Parties can trade seats after the count",
+     "Seats come only from votes."
+    ]
+   ],
+   "exp": "Absentee ballots come in last."
+  }
+ ],
+ "Math vs. politics": [
+  {
+   "q": "Your coalition: Likud 27, Yashar 21, Shas 7, UTJ 6, Otzma Yehudit 6, Religious Zionism 6 = 73. What makes it unlikely?",
+   "right": "Yashar won't sit with Netanyahu",
+   "wrong": [
+    [
+     "73 is short of a majority",
+     "73 is more than 61."
+    ],
+    [
+     "Shas and UTJ are too small to count",
+     "Every seat counts toward 61."
+    ],
+    [
+     "Likud isn't part of Netanyahu's bloc",
+     "Likud leads that bloc."
+    ]
+   ],
+   "exp": "Eisenkot ruled out sitting with Netanyahu."
+  }
+ ],
+ "The key partner": [
+  {
+   "q": "Why is Yashar the key piece of your 73-seat coalition?",
+   "right": "Without its 21 seats, the rest has only 52",
+   "wrong": [
+    [
+     "It is the largest party",
+     "Likud, with 27, is the largest."
+    ],
+    [
+     "It is a Haredi party",
+     "Yashar is a centrist party."
+    ],
+    [
+     "It is already in Netanyahu's governing bloc",
+     "It is an opposition party."
+    ]
+   ],
+   "exp": "73 − 21 = 52, short of 61."
+  }
+ ],
+ "Bennett's red line": [
+  {
+   "q": "Bennett rules out Netanyahu and Ben-Gvir. What does that do to the Netanyahu bloc's options?",
+   "right": "Beyachad can't be its partner",
+   "wrong": [
+    [
+     "It gives the bloc an easy majority",
+     "Ruling out partners shrinks options."
+    ],
+    [
+     "Ben-Gvir must now lead the bloc",
+     "Likud still leads it."
+    ],
+    [
+     "Likud must join Beyachad's government",
+     "Bennett ruled Likud's leader out."
+    ]
+   ],
+   "exp": "Fewer possible partners for Likud."
+  }
+ ],
+ "Eisenkot's four conditions": [
+  {
+   "q": "Why did Eisenkot say Ra'am won't be part of his next government?",
+   "right": "He doesn't see it meeting his four conditions",
+   "wrong": [
+    [
+     "Ra'am already sits in Netanyahu's governing bloc",
+     "Ra'am hasn't joined either camp."
+    ],
+    [
+     "Ra'am failed to cross the threshold",
+     "That is not the reason JTA reports."
+    ],
+    [
+     "Ra'am refused to run in 2026",
+     "Ra'am ran."
+    ]
+   ],
+   "exp": "He doubts any Arab or Haredi party meets all four."
+  }
+ ],
+ "Promises that bend": [
+  {
+   "q": "If Eisenkot joined Netanyahu after the vote, what risk does your answer point to?",
+   "right": "Losing the voters who chose him",
+   "wrong": [
+    [
+     "Losing his Knesset seats at once",
+     "Seats stay until the next election."
+    ],
+    [
+     "Being banned from the Knesset",
+     "Nothing in the sources says so."
+    ],
+    [
+     "None, since voters expect it",
+     "Voters chose Yashar as the alternative to Netanyahu."
+    ]
+   ],
+   "exp": "Breaking the main promise risks his base."
+  }
+ ],
+ "Likud": [
+  {
+   "q": "Which goal fits Likud's platform, according to JTA?",
+   "right": "Less power for the Supreme Court",
+   "wrong": [
+    [
+     "A Palestinian state next to Israel",
+     "That is the Democrats."
+    ],
+    [
+     "Civil marriage without a rabbi",
+     "That is also the Democrats."
+    ],
+    [
+     "Military or civil service for every citizen",
+     "That is Yashar's national service."
+    ]
+   ],
+   "exp": "Likud wants elected leaders to have more control and to limit the Court."
+  }
+ ],
+ "Otzma Yehudit": [
+  {
+   "q": "Bennett said one Netanyahu-bloc leader has 'no place' in his government. Which party does that leader head?",
+   "right": "Otzma Yehudit",
+   "wrong": [
+    [
+     "Shas",
+     "Shas is led by Aryeh Deri."
+    ],
+    [
+     "Yisrael Beiteinu",
+     "Liberman's party is in the opposition."
+    ],
+    [
+     "United Torah Judaism",
+     "UTJ is not the party Bennett named."
+    ]
+   ],
+   "exp": "Ben-Gvir leads Otzma Yehudit."
+  }
+ ],
+ "Shas": [
+  {
+   "q": "A voter whose family came from Morocco wants funding for religious schools. Which party is aimed at this voter?",
+   "right": "Shas",
+   "wrong": [
+    [
+     "United Torah Judaism",
+     "UTJ represents Ashkenazi Haredim (Eastern Europe)."
+    ],
+    [
+     "Yisrael Beiteinu",
+     "It opposes funding for the ultra-Orthodox."
+    ],
+    [
+     "Ra'am",
+     "Ra'am represents Arab Israelis."
+    ]
+   ],
+   "exp": "Sephardi and Mizrahi Jews have roots in the Middle East and North Africa."
+  }
+ ],
+ "Religious Zionism": [
+  {
+   "q": "A party wants Israel to keep control of and expand settlements in the West Bank. Which fits best?",
+   "right": "Religious Zionism",
+   "wrong": [
+    [
+     "Hadash-Ta'al-Balad",
+     "Arab parties; settlements are not their goal."
+    ],
+    [
+     "Ra'am",
+     "An Arab party; not its goal."
+    ],
+    [
+     "Beyachad",
+     "A centrist alliance; not its core issue."
+    ]
+   ],
+   "exp": "Smotrich's settlement policy."
+  }
+ ],
+ "Running on one list": [
+  {
+   "q": "Why would two small parties run on one list?",
+   "right": "So both clear the threshold",
+   "wrong": [
+    [
+     "So their votes can skip the count",
+     "Every list's votes are counted."
+    ],
+    [
+     "So the president must choose them",
+     "The president picks whoever can build 61."
+    ],
+    [
+     "Because only ten lists may run",
+     "There is no such limit in the sources."
+    ]
+   ],
+   "exp": "Combined votes get over 3.25%."
+  }
+ ],
+ "United Torah Judaism": [
+  {
+   "q": "Which two factions make up UTJ?",
+   "right": "Agudat Yisrael and Degel HaTorah",
+   "wrong": [
+    [
+     "Agudat Yisrael and Shas's Sephardi faction",
+     "Shas is a separate party for Sephardi and Mizrahi Jews."
+    ],
+    [
+     "Hadash and Ta'al",
+     "Those are Arab parties."
+    ],
+    [
+     "Labor and Meretz",
+     "Those merged into the Democrats."
+    ]
+   ],
+   "exp": "Hasidic plus Lithuanian-style."
+  }
+ ],
+ "Yisrael Beiteinu": [
+  {
+   "q": "A secular, Russian-speaking, right-leaning voter is angry about draft exemptions. Which party fits?",
+   "right": "Yisrael Beiteinu",
+   "wrong": [
+    [
+     "Shas",
+     "Shas wants the exemptions kept."
+    ],
+    [
+     "Otzma Yehudit",
+     "Its focus is security; it sits with Netanyahu."
+    ],
+    [
+     "Hadash-Ta'al-Balad",
+     "An Arab joint list, not center-right."
+    ]
+   ],
+   "exp": "Center-right, secular, anti-exemption."
+  }
+ ],
+ "Blue and White": [
+  {
+   "q": "Why might Blue and White win no seats at all?",
+   "right": "It may get under 3.25%",
+   "wrong": [
+    [
+     "It decided not to run in 2026",
+     "It is running."
+    ],
+    [
+     "It merged into Likud",
+     "It did not merge."
+    ],
+    [
+     "Gantz is barred from the Knesset",
+     "Nothing in the sources says so."
+    ]
+   ],
+   "exp": "Polling so low it might miss the threshold."
+  }
+ ],
+ "Hadash-Ta'al-Balad": [
+  {
+   "q": "Which party has both Arab and Jewish members?",
+   "right": "Hadash, in the joint list",
+   "wrong": [
+    [
+     "Balad, in the joint list",
+     "Balad is the hardline nationalist party."
+    ],
+    [
+     "Ta'al, in the joint list",
+     "Ta'al focuses on Arab citizens' rights."
+    ],
+    [
+     "Ra'am, the United Arab List",
+     "Ra'am is tied to the Islamic Movement."
+    ]
+   ],
+   "exp": "Hadash is socialist, Arab and Jewish."
+  }
+ ],
+ "Ra'am": [
+  {
+   "q": "What made Ra'am's 2021 move historic?",
+   "right": "An Arab party joined a governing coalition",
+   "wrong": [
+    [
+     "It won the most seats in the Knesset",
+     "It is a small party."
+    ],
+    [
+     "It formed the joint list with Hadash",
+     "It runs separately from Hadash-Ta'al-Balad."
+    ],
+    [
+     "It joined Netanyahu's bloc for good in 2021",
+     "It hasn't joined either camp."
+    ]
+   ],
+   "exp": "The first Arab party in a coalition in decades."
+  }
+ ],
+ "Beyachad": [
+  {
+   "q": "Which partner could Beyachad accept?",
+   "right": "Yashar",
+   "wrong": [
+    [
+     "Likud",
+     "Netanyahu's party is ruled out."
+    ],
+    [
+     "Shas",
+     "A Haredi party, ruled out."
+    ],
+    [
+     "United Torah Judaism",
+     "A Haredi party, ruled out."
+    ]
+   ],
+   "exp": "Yashar is neither Netanyahu's nor Haredi."
+  }
+ ],
+ "Yashar": [
+  {
+   "q": "Which pair of goals belongs to Yashar?",
+   "right": "Service for all; help for reservists",
+   "wrong": [
+    [
+     "Draft exemptions; religious school funding",
+     "Those are Shas and UTJ goals."
+    ],
+    [
+     "Settlement growth; weaker Supreme Court",
+     "Those are right-wing goals."
+    ],
+    [
+     "Civil marriage; two-state solution",
+     "Those are the Democrats' goals."
+    ]
+   ],
+   "exp": "National service for everyone, and support for reservists and lower living costs."
+  }
+ ],
+ "The Democrats": [
+  {
+   "q": "A couple wants to marry in Israel without a rabbi. Which party campaigns for this?",
+   "right": "The Democrats",
+   "wrong": [
+    [
+     "Shas",
+     "A religious party; keeps religious authority."
+    ],
+    [
+     "Likud",
+     "Not its platform."
+    ],
+    [
+     "United Torah Judaism",
+     "A Haredi party; keeps religious authority."
+    ]
+   ],
+   "exp": "Civil marriage is a Democrats goal."
+  }
+ ],
+ "The Reservists": [
+  {
+   "q": "Why hasn't Hendel taken a hard stand against Netanyahu personally?",
+   "right": "To keep his options open",
+   "wrong": [
+    [
+     "Because he is a Likud member",
+     "He came from Blue and White."
+    ],
+    [
+     "Because he supports Haredi exemptions",
+     "His party opposes them."
+    ],
+    [
+     "Because his party left the race",
+     "It is running."
+    ]
+   ],
+   "exp": "Staying 'between the blocs'."
+  }
+ ],
+ "Haredi Public": [
+  {
+   "q": "What does Haredi Public demand from Shas and UTJ?",
+   "right": "A seat for one of its members on their lists",
+   "wrong": [
+    [
+     "That they both leave the Knesset",
+     "It wants in, not out."
+    ],
+    [
+     "That Haredi men serve in the army like everyone",
+     "It wants the arrests of yeshiva students stopped."
+    ],
+    [
+     "A merger with Yisrael Beiteinu",
+     "Liberman opposes Haredi funding."
+    ]
+   ],
+   "exp": "It pushes from inside the Haredi parties."
+  }
+ ],
+ "Amcha Yisrael": [
+  {
+   "q": "Why do analysts warn Amcha Yisrael could help the center-left?",
+   "right": "It may split the right",
+   "wrong": [
+    [
+     "It plans to join the Democrats",
+     "It is a right-wing party."
+    ],
+    [
+     "It supports a Palestinian state",
+     "It rules one out."
+    ],
+    [
+     "It will not run in 2026",
+     "It is running."
+    ]
+   ],
+   "exp": "Right-wing votes divided between more lists."
+  }
+ ],
+ "Ballot letters": [
+  {
+   "q": "Why do long-established parties keep the same ballot letters?",
+   "right": "Voters recognize them at the polls",
+   "wrong": [
+    [
+     "The law forbids new letters",
+     "New parties get new codes."
+    ],
+    [
+     "The letters show each party's seats",
+     "They are just identifiers."
+    ],
+    [
+     "Letters are given only after winning",
+     "Codes are on the slip on Election Day."
+    ]
+   ],
+   "exp": "Recognition on Election Day."
+  }
+ ],
+ "The Maccabees": [
+  {
+   "q": "What does the reading say the Maccabees and the Posner family have in common?",
+   "right": "Standing up for Judaism against a powerful force",
+   "wrong": [
+    [
+     "Both won a military war against a foreign empire",
+     "The Posners lit a menorah; they fought no war."
+    ],
+    [
+     "Both hid their Judaism to stay safe",
+     "Both did the opposite of hiding."
+    ],
+    [
+     "Both lived in Nazi Germany",
+     "The Maccabees lived over 2,000 years earlier."
+    ]
+   ],
+   "exp": "Both stood up to a force that wanted Judaism gone or abandoned."
+  }
+ ],
+ "The Posner menorah": [
+  {
+   "q": "Why does the reading treat a menorah in a window as brave?",
+   "right": "It was openly Jewish facing Nazis",
+   "wrong": [
+    [
+     "It was against the law to own one",
+     "The sources don't say so."
+    ],
+    [
+     "It started a military uprising",
+     "It was a display, not a revolt."
+    ],
+    [
+     "It was the first menorah ever lit",
+     "Menorahs go back to the Maccabees."
+    ]
+   ],
+   "exp": "Being openly Jewish in front of open hatred."
+  }
+ ],
+ "Eichenstein's message": [
+  {
+   "q": "Eichenstein admits he isn't sure he'd have been as brave as the Posners. What lesson does he draw?",
+   "right": "Bravery, and fighting hatred in his own way",
+   "wrong": [
+    [
+     "Light one more candle each night",
+     "That is Berger's lesson."
+    ],
+    [
+     "Hide Jewish symbols in public until it is safe again",
+     "The reading's title says the opposite."
+    ],
+    [
+     "Holidays are only about the past",
+     "He ties the holiday to hatred today."
+    ]
+   ],
+   "exp": "Courage, shown honestly."
+  }
+ ],
+ "Berger's message": [
+  {
+   "q": "Berger links adding a candle each night to what duty?",
+   "right": "Passing on the mesorah",
+   "wrong": [
+    [
+     "Fighting the Greeks again",
+     "His lesson is about tradition, not war."
+    ],
+    [
+     "Keeping Judaism private and quiet",
+     "Adding light is the opposite of hiding."
+    ],
+    [
+     "Copying the Posners' window exactly",
+     "His focus is the mitzvah and the mesorah, not that story."
+    ]
+   ],
+   "exp": "Tradition plus more light every day."
+  }
+ ],
+ "Mesorah": [
+  {
+   "q": "A grandmother teaches her grandson the family's Chanukah blessings. What is she passing on?",
+   "right": "The mesorah",
+   "wrong": [
+    [
+     "The Mishkan",
+     "That was the desert sanctuary."
+    ],
+    [
+     "The covenant of the pieces",
+     "That is Genesis 15."
+    ],
+    [
+     "Naaseh v'Nishmah",
+     "That was the people's answer at Sinai."
+    ]
+   ],
+   "exp": "Tradition passed down."
+  }
+ ],
+ "'Don't hide' message": [
+  {
+   "q": "Why is that message especially relevant today, according to your answer?",
+   "right": "Rising antisemitism",
+   "wrong": [
+    [
+     "Antisemitism has disappeared in most countries",
+     "The officials say it is increasing."
+    ],
+    [
+     "Chanukah is a new holiday",
+     "It marks events over 2,000 years old."
+    ],
+    [
+     "Hiding is now required by law",
+     "No source says so."
+    ]
+   ],
+   "exp": "When Jews feel threatened, they often try to blend in; the article argues against it."
+  }
+ ],
+ "The cost of being visible": [
+  {
+   "q": "A student is deciding whether to wear a Star of David to school. Which challenge does your answer name?",
+   "right": "It could make the student a target",
+   "wrong": [
+    [
+     "Schools in the US ban religious symbols",
+     "No source says so."
+    ],
+    [
+     "It changes the student's nationality",
+     "A symbol doesn't change nationality."
+    ],
+    [
+     "Only adults may wear one",
+     "No such rule."
+    ]
+   ],
+   "exp": "Visible Jews can be targeted; that's why choosing to be visible matters."
+  }
+ ],
+ "Holidays and nationhood": [
+  {
+   "q": "How does Chanukah connect to the nation vs. country idea?",
+   "right": "It keeps a nation united without one country",
+   "wrong": [
+    [
+     "It proves a nation must have land",
+     "Jews celebrate it in many countries."
+    ],
+    [
+     "It shows a country can't hold many nations",
+     "That isn't what the holiday shows."
+    ],
+    [
+     "It replaced the covenant as what makes Jews a people",
+     "It builds on Jewish history; it replaced nothing."
+    ]
+   ],
+   "exp": "Shared practice holds a nation together across borders."
+  }
+ ]
+}

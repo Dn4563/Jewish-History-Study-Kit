@@ -1,0 +1,228 @@
+{
+ "flows": [
+  {
+   "id": "N1",
+   "deck": 1,
+   "title": "Nation first, country last",
+   "steps": [
+    "Promise: Avraham will become a great nation; land promised",
+    "Egypt: the family becomes 'the people of the Children of Israel'",
+    "Exodus: freed together, a shared history",
+    "Sinai: Torah, 'a kingdom of priests and a holy nation', no land",
+    "Yehoshua: they enter Eretz Yisrael; later kings: now a country"
+   ]
+  },
+  {
+   "id": "N2",
+   "deck": 2,
+   "title": "How 2026 played out",
+   "steps": [
+    "Before the vote: JTA poll of polls, Likud projected 27",
+    "10 p.m.: exit polls, Netanyahu bloc 51 to 62 (average 54)",
+    "Overnight count (79%): right bloc 53, Arab parties 18, left bloc 49",
+    "No bloc reaches 61, double-envelope votes still out",
+    "Coalition talks: who can build 61 despite the red lines?"
+   ]
+  },
+  {
+   "id": "N3",
+   "deck": 2,
+   "title": "Testing a coalition",
+   "steps": [
+    "Add the seats: at least 61?",
+    "Check red lines: has any partner ruled another out?",
+    "Check policy clashes (draft, courts, inquiry into October 7)",
+    "Find the key partner: who, if they leave, drops it below 61?",
+    "Ask what that partner gains (ministries, influence) and risks (its voters)"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Nation vs. country",
+   "deck": 1,
+   "rows": [
+    [
+     "",
+     "Nation",
+     "Country (state)"
+    ],
+    [
+     "About",
+     "Who the people are",
+     "Who governs the land"
+    ],
+    [
+     "Made of",
+     "Shared history, culture, language, unity",
+     "Government, borders, sovereignty"
+    ],
+    [
+     "Can exist without the other?",
+     "Yes (Israel at Sinai)",
+     "Yes; one country can hold many nations"
+    ],
+    [
+     "Both together",
+     "Nation-state",
+     "Nation-state"
+    ]
+   ]
+  },
+  {
+   "title": "The parties of 2026",
+   "deck": 3,
+   "rows": [
+    [
+     "Party",
+     "Leader",
+     "Where",
+     "Key issue"
+    ],
+    [
+     "Likud",
+     "Netanyahu",
+     "Right, coalition",
+     "Security; limit the Supreme Court"
+    ],
+    [
+     "Otzma Yehudit",
+     "Ben Gvir",
+     "Far right, coalition",
+     "No Palestinian state; tough policing"
+    ],
+    [
+     "Shas",
+     "Deri",
+     "Sephardi/Mizrahi religious, coalition",
+     "Religious schools; exemptions"
+    ],
+    [
+     "Religious Zionism",
+     "Smotrich",
+     "Far right, coalition",
+     "Settlements"
+    ],
+    [
+     "UTJ",
+     "(two factions)",
+     "Ashkenazi Haredi, coalition",
+     "Torah study instead of service"
+    ],
+    [
+     "Yisrael Beiteinu",
+     "Liberman",
+     "Center-right, opposition",
+     "Secular; against exemptions"
+    ],
+    [
+     "Blue and White",
+     "Gantz",
+     "Opposition",
+     "May miss the threshold"
+    ],
+    [
+     "Hadash-Ta'al-Balad",
+     "(joint list)",
+     "Arab parties",
+     "Equal rights; reunite Arab lists"
+    ],
+    [
+     "Ra'am",
+     "Abbas",
+     "Arab, neither camp",
+     "Practical gains; joined 2021 coalition"
+    ],
+    [
+     "Beyachad",
+     "Bennett (with Lapid)",
+     "Center, opposition",
+     "Shared service; not with Netanyahu"
+    ],
+    [
+     "Yashar",
+     "Eisenkot",
+     "Center, opposition",
+     "National service for all"
+    ],
+    [
+     "Democrats",
+     "Golan",
+     "Left, opposition",
+     "Two states; civil marriage"
+    ],
+    [
+     "Reservists",
+     "Hendel",
+     "Between the blocs",
+     "No government with non-serving parties"
+    ],
+    [
+     "Haredi Public",
+     "(new)",
+     "Haredi",
+     "Stop yeshiva arrests; poverty"
+    ],
+    [
+     "Amcha Yisrael",
+     "Winter, Haddad",
+     "Right",
+     "Haredi enlistment; no Palestinian state"
+    ]
+   ]
+  },
+  {
+   "title": "Two Chanukah lessons",
+   "deck": 4,
+   "rows": [
+    [
+     "Official",
+     "Lesson",
+     "From"
+    ],
+    [
+     "Simcha Eichenstein",
+     "Bravery (honest about his own doubt)",
+     "The Posner menorah"
+    ],
+    [
+     "Sam Berger",
+     "Tradition: hand down the mesorah, add light daily",
+     "One more candle each night (Talmud)"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "One-line answers",
+   "kind": "list",
+   "items": [
+    "Nation = who the people are; country = who governs the land.",
+    "Nation-state = one nation with its own country.",
+    "Israel was a nation at Sinai, a country only after entering the land.",
+    "2026: Likud largest (27), Yashar second (21); no bloc reached 61.",
+    "Largest party ≠ government: whoever builds 61 governs.",
+    "61 on paper can still fail: red lines and policy clashes.",
+    "Chanukah: stand up for Judaism; don't hide; holidays hold a nation together across countries."
+   ]
+  },
+  {
+   "title": "Red lines (JTA)",
+   "kind": "list",
+   "items": [
+    "Bennett: never with Netanyahu; no place for Ben-Gvir.",
+    "Beyachad: anyone except Netanyahu and the Haredi parties.",
+    "Eisenkot: not with Netanyahu; Arab or Haredi partners must meet his four conditions (so not Ra'am).",
+    "Democrats: centrists yes, Netanyahu no.",
+    "Reservists: no government with parties whose members don't serve."
+   ]
+  }
+ ],
+ "topicDeck": {
+  "Nation and country": 1,
+  "Election": 2,
+  "Parties": 3,
+  "Chanukah": 4
+ }
+}
