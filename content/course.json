@@ -28,7 +28,7 @@
   "midterm": {
     "date": "2026-12-16",
     "time": "12:30",
-    "mins": 90,
+    "mins": 120,
     "mc": 45,
     "mcPer": {
       "u1": 33,
@@ -41,6 +41,7 @@
     ],
     "format": "45 multiple choice and 10 hard short answers",
     "note": "Like Test 1: expect to use evidence and apply ideas, not repeat definitions. Short answers: 2 to 4 sentences each, with specific evidence.",
-    "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length (90 minutes used) and which units are covered VERIFY."
+    "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Which units are covered: VERIFY.",
+    "extraTime": "Extended time: until 3:30 (+50%) or 4:30 (+100%)"
   }
 }
