@@ -301,28 +301,106 @@
  ],
  "cheat": [
   {
-   "title": "Skills on the test",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Best-supported conclusion: what the source proves, not just what's true.",
-    "Compare two sources or events.",
-    "Cause and effect.",
-    "Evidence vs. inference.",
-    "Spot overgeneralization ('all,' 'everyone').",
-    "Apply a concept to a new example.",
-    "Test claims against counterevidence; weigh interpretations; know a source's limits."
+    "Jewish history starts with Avraham because the covenant starts with him: a two-way, ongoing relationship passed down.",
+    "Chosen means responsible, not perfect: Avraham argues for Sodom but stays silent about Hagar.",
+    "In Egypt a family becomes a people; growth makes the new Pharaoh see them as a threat.",
+    "Criticizing a government's policy is not the same as hostility to Jews as Jews.",
+    "In Israel the largest party doesn't automatically govern: whoever builds 61 seats does."
    ]
   },
   {
-   "title": "One-line answers",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "Covenant = two-way, ongoing, passed down.",
-    "Chosen = responsibility, not perfection.",
-    "Torah gives no reason for choosing Avraham.",
-    "Family → people (Exodus 1) → nation (laws, worship, land).",
-    "Pakod yifkod: 'G-d will surely take notice of you.'",
-    "Largest party ≠ governing party; need 61."
+    "Covenant: a binding two-way relationship with promises and duties, passed to later generations",
+    "Brit milah: circumcision, the covenant's physical sign",
+    "Akeida: the binding of Yitzchak (Genesis 22)",
+    "Chosenness: being given a mission and its duties",
+    "Midrash: rabbinic stories that fill gaps in the Torah text",
+    "Pakod yifkod: \"G-d will surely take notice of you\" (Joseph's promise of a return)",
+    "Goshen: the region of Egypt where Yaakov's family settled and grew",
+    "Antisemitism: hostility toward Jews because they are Jews",
+    "Electoral threshold: the minimum share (about 3.25%) to enter the Knesset",
+    "Coalition: parties joining to reach 61 of 120 seats"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Torah text: no reason given for choosing Avraham",
+     "Midrash and Rambam: he discovered G-d himself"
+    ],
+    [
+     "Covenant: two-way, ongoing, inherited",
+     "A deal: one-time; a belief: private"
+    ],
+    [
+     "Sodom: argues for strangers",
+     "Hagar, the Akeida: no argument"
+    ],
+    [
+     "Family: Yaakov's 70 persons",
+     "People: Exodus 1; nation: laws, worship, land"
+    ],
+    [
+     "Criticism of a policy",
+     "Hostility to Jews as Jews"
+    ],
+    [
+     "Evidence: what the text says",
+     "Inference: what it suggests, not proves"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Avraham's call → he leaves Ur's wealth and networks → his response suggests (not proves) trust",
+    "Famine → Joseph brings the family to Goshen → prosperity → rapid growth",
+    "Growth + a Pharaoh who \"did not know Yosef\" → fear of a disloyal group → oppression",
+    "Genesis 15: oppression comes before the return → the covenant is a long path, not an easy one",
+    "Party-list voting + threshold → many parties → no one reaches 61 → coalitions, which can fall apart"
+   ]
+  },
+  {
+   "title": "Skills your teacher tests",
+   "kind": "list",
+   "items": [
+    "Best-supported conclusion: what BOTH sources support, not what is merely true",
+    "Compare two sources or events; cause and effect",
+    "Evidence vs. inference; spot overgeneralization (\"all,\" \"always\")",
+    "Honors: test a claim against counterevidence, know a source's limits, pick the strongest answer"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "A choice that fits one passage but not the other is wrong on a \"both passages\" question",
+    "\"Chosen\" never means \"morally perfect\" or \"better than others\"",
+    "A rise in reported incidents can reflect more reporting, not only more incidents",
+    "The 3.25% threshold is to ENTER the Knesset; passing it gives about 4 seats",
+    "Israel's president is mainly ceremonial but DOES pick who tries to form a government"
+   ]
+  },
+  {
+   "title": "From your tests",
+   "kind": "list",
+   "items": [
+    "Units 1 and 2 Assessment: 84 (17/21 + 3/3 extra credit)",
+    "Missed 1, 2, 3 and 13: all \"read two texts together\" questions",
+    "Each time you chose an answer true to one text; the right one joined both texts",
+    "Quick Check: 9/10. Missed #5: the president DOES appoint who tries to form a government"
    ]
   }
  ],

@@ -42,6 +42,20 @@
     "format": "45 multiple choice and 10 hard short answers",
     "note": "Like Test 1: expect to use evidence and apply ideas, not repeat definitions. Short answers: 2 to 4 sentences each, with specific evidence.",
     "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Which units are covered: VERIFY.",
-    "extraTime": "Extended time: until 3:30 (+50%) or 4:30 (+100%)"
+    "extraTime": "Extended time: until 3:30 (+50%) or 4:30 (+100%)",
+    "cheat": [
+      {
+        "title": "How your teacher writes questions",
+        "kind": "list",
+        "items": [
+          "Two texts, then \"which conclusion is best supported by BOTH\": the answer must use both",
+          "\"Strongest\" answer, not just a plausible one; watch for overgeneralizing words",
+          "Claims about data: ask what else could explain it (more reporting, a small sample)",
+          "Israel's government: 120 seats, 61 to govern, 3.25% threshold, the president's role",
+          "Short answers: 3-4 sentences, a clear position, one specific example (Avraham, the covenant, Egypt)"
+        ]
+      }
+    ],
+    "scope": "Units 1 and 2: Avraham and the covenant, the family tree, Egypt from family to people to nation, antisemitism and evaluating claims, Israel's government and the 2026 election, nation vs. country, Rosh Hashanah and Chanukah (exact units: VERIFY)."
   }
 }

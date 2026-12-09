@@ -195,27 +195,83 @@
  ],
  "cheat": [
   {
-   "title": "One-line answers",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Nation = who the people are; country = who governs the land.",
-    "Nation-state = one nation with its own country.",
-    "Israel was a nation at Sinai, a country only after entering the land.",
-    "2026: Likud largest (27), Yashar second (21); no bloc reached 61.",
-    "Largest party ≠ government: whoever builds 61 governs.",
-    "61 on paper can still fail: red lines and policy clashes.",
-    "Chanukah: stand up for Judaism; don't hide; holidays hold a nation together across countries."
+    "A nation is who the people are; a country is who governs the land. Israel was a nation at Sinai before it had a country.",
+    "2026: Likud was largest, but no bloc reached 61, so red lines decide who can govern.",
+    "Chanukah: stand up for Judaism openly; shared holidays hold a nation together across countries."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Nation: a people bound by shared history, culture and unity",
+    "Country (state): a government with borders and sovereignty",
+    "Nation-state: one nation with its own country",
+    "Bloc: parties that usually back the same prime minister",
+    "Red line: a partner a party refuses to sit with",
+    "Mesorah: the tradition handed down generation to generation"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Nation: who the people are",
+     "Country: who governs the land"
+    ],
+    [
+     "Israel at Sinai: a nation",
+     "In the land: a country too"
+    ],
+    [
+     "Largest party (Likud, 27)",
+     "Governing: whoever builds 61"
+    ],
+    [
+     "61 on paper",
+     "A working coalition (red lines can block it)"
+    ],
+    [
+     "Eichenstein: bravery",
+     "Berger: hand down the tradition"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Threshold → small parties merge or risk wasted votes (Blue and White may miss it)",
+    "Red lines (Bennett, Eisenkot, Reservists) → fewer possible coalitions",
+    "One more candle each night → adding light daily, a model for passing on tradition"
    ]
   },
   {
    "title": "Red lines (JTA)",
    "kind": "list",
    "items": [
-    "Bennett: never with Netanyahu; no place for Ben-Gvir.",
-    "Beyachad: anyone except Netanyahu and the Haredi parties.",
-    "Eisenkot: not with Netanyahu; Arab or Haredi partners must meet his four conditions (so not Ra'am).",
-    "Democrats: centrists yes, Netanyahu no.",
-    "Reservists: no government with parties whose members don't serve."
+    "Bennett: never with Netanyahu; no place for Ben-Gvir",
+    "Beyachad: anyone except Netanyahu and the Haredi parties",
+    "Eisenkot: not with Netanyahu; Arab or Haredi partners must meet his four conditions",
+    "Democrats: centrists yes, Netanyahu no",
+    "Reservists: no government with parties whose members don't serve"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "A poll or exit poll is a snapshot, not a result",
+    "One country can hold many nations; a nation can exist without a country",
+    "Ra'am joined a coalition in 2021 but sits in neither camp"
    ]
   }
  ],

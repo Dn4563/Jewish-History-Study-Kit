@@ -19,6 +19,7 @@ import importlib, json, os, random, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "../../content")
 sys.path.insert(0, HERE)
+from review import CHEAT, MISSED, MISSED_NOTE, MID_CHEAT  # noqa: E402
 
 def M(s):
     return s
@@ -75,7 +76,9 @@ def build(mod):
             md.append("")
     open(os.path.join(root, "cards.md"), "w").write("\n".join(md))
     json.dump(asks, open(os.path.join(root, "asks.json"), "w"), indent=1, ensure_ascii=False)
-    json.dump(MM(U.GUIDE), open(os.path.join(root, "guide.json"), "w"), indent=1, ensure_ascii=False)
+    guide = dict(U.GUIDE)
+    if U.DIR in CHEAT: guide["cheat"] = CHEAT[U.DIR]
+    json.dump(MM(guide), open(os.path.join(root, "guide.json"), "w"), indent=1, ensure_ascii=False)
     json.dump([], open(os.path.join(root, "scenarios.json"), "w"))
     open(os.path.join(root, "watch.md"), "w").write(M(U.WATCH))
     tips = ["Read every choice before you pick: the test asks for the BEST-supported answer, not just one that is true.",
@@ -143,9 +146,27 @@ def add_saq(dirname, items):
     print(f"{dirname}: {len(items)} short answers")
 
 
+MISSED_NAME = "You missed this before"
+
+
+def add_review(dirname):
+    """Hand-written Unit 1: puts in the rebuilt cheat sheet and, first in Practice, the "You missed this before" set."""
+    g = os.path.join(ROOT, dirname, "guide.json")
+    d = json.load(open(g)); d["cheat"] = CHEAT[dirname]
+    json.dump(d, open(g, "w"), indent=1, ensure_ascii=False)
+    p = os.path.join(ROOT, dirname, "practice.json")
+    d = json.load(open(p))
+    sec = {"name": MISSED_NAME, "mode": "practice", "tips": [MISSED_NOTE, "On a two-text question, cover the choices and say what BOTH texts share before you look."],
+           "questions": mcqs(MISSED, "Y", 707)}
+    d["sections"] = [sec] + [s for s in d["sections"] if s["name"] != MISSED_NAME]
+    json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
+    print(f"{dirname}: cheat sheet, {len(MISSED)} missed-before questions")
+
+
 if __name__ == "__main__":
     import saq_u1
     add_saq(saq_u1.DIR, saq_u1.SAQ)
+    add_review(saq_u1.DIR)
     for m in (sys.argv[1:] or ["u2"]):
         build(m)
     if BAD:

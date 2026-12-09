@@ -1,6 +1,142 @@
 {
  "sections": [
   {
+   "name": "You missed this before",
+   "mode": "practice",
+   "tips": [
+    "Your Units 1 and 2 Assessment: you missed 1, 2, 3 and 13, all two-text questions where you picked a choice true to one text but not both. Your Quick Check: #5, the president's role. These are new questions built the same way.",
+    "On a two-text question, cover the choices and say what BOTH texts share before you look."
+   ],
+   "questions": [
+    {
+     "id": "Y1",
+     "type": "mcq",
+     "skill": "Two sources",
+     "topic": "Two sources",
+     "stem": "Deuteronomy 16:20 says, \"Justice, justice shall you pursue.\" In Genesis 18:25 Avraham asks G-d, \"Shall not the Judge of all the earth do justly?\" before Sodom is destroyed. Which conclusion is best supported by BOTH?",
+     "options": [
+      "Justice is reached mainly by accepting the decisions of those in authority",
+      "Pursuing justice can mean challenging the highest authority for others",
+      "Justice is owed mainly to members of one's own family and community",
+      "Avraham's argument shows justice depends on counting the righteous"
+     ],
+     "ans": 1,
+     "exp": "Deuteronomy commands pursuing justice; Avraham shows what that can look like: challenging an unfair outcome on behalf of others. The right answer joins both texts.",
+     "why": [
+      "Avraham does the opposite: he questions the decision.",
+      "",
+      "Sodom was a foreign city; Avraham argues for strangers there.",
+      "That's a detail of Genesis 18 only; it doesn't use Deuteronomy at all."
+     ]
+    },
+    {
+     "id": "Y2",
+     "type": "mcq",
+     "skill": "Two sources",
+     "topic": "Two sources",
+     "stem": "In Genesis 18:19 Avraham is chosen \"so that he will instruct his children and his household\" in righteousness and justice. A man gives popular public lectures on ethics but ignores his own children's questions. What do the verse and the example together suggest?",
+     "options": [
+      "Public teaching matters more than the example set within one's family",
+      "Passing on righteousness starts with living it at home",
+      "Righteousness passes to the next generation automatically through descent",
+      "Duties to family members always outweigh duties to outsiders"
+     ],
+     "ans": 1,
+     "exp": "Genesis 18:19 ties the covenant to teaching one's own household; the example fails exactly there. Both point to modeling righteousness at home.",
+     "why": [
+      "The verse puts the household first; the example shows what's missing.",
+      "",
+      "The verse says Avraham must instruct them: it isn't automatic.",
+      "Overgeneralization: neither text says family always comes first."
+     ]
+    },
+    {
+     "id": "Y3",
+     "type": "mcq",
+     "skill": "Two sources",
+     "topic": "Two sources",
+     "stem": "Micah 6:8: \"Do justly, love mercy, and walk humbly with your G-d.\" Which connection to Avraham's selection is most defensible?",
+     "options": [
+      "Avraham was chosen because of the wealth and success he had in Ur",
+      "Being chosen means Avraham never made a moral mistake in his life",
+      "Knowing G-d is a private belief that carries no duties to other people",
+      "Being chosen is tied to ethical duties, not to status or power"
+     ],
+     "ans": 3,
+     "exp": "Micah defines walking with G-d through justice and mercy; that matches the class idea that chosenness means responsibility.",
+     "why": [
+      "The Torah gives no reason, and he left Ur's wealth behind.",
+      "Chosen ≠ perfect: think of Hagar.",
+      "Micah links knowing G-d to justice and mercy toward others.",
+      ""
+     ]
+    },
+    {
+     "id": "Y4",
+     "type": "mcq",
+     "skill": "Two sources",
+     "topic": "Two sources",
+     "stem": "Genesis 12:3 promises Avraham that \"all the families of the earth shall be blessed through you.\" Exodus 19:6 calls Israel \"a kingdom of priests and a holy nation.\" How does the later verse build on the earlier one?",
+     "options": [
+      "It cancels Avraham's covenant and replaces it with a new set of duties",
+      "It limits the blessing so that it reaches only the Israelites themselves",
+      "A mission once given to one man now belongs to a whole people",
+      "It turns the covenant into a promise about land and nothing else"
+     ],
+     "ans": 2,
+     "exp": "Genesis 12 gives Avraham a role toward all families; Exodus 19 hands the same kind of role to the whole nation.",
+     "why": [
+      "It extends the covenant; it doesn't replace it.",
+      "A kingdom of priests serves others, like the blessing to all families.",
+      "",
+      "Neither verse is about land."
+     ]
+    },
+    {
+     "id": "Y5",
+     "type": "mcq",
+     "skill": "Israel's government",
+     "topic": "Israel's government",
+     "stem": "After an Israeli election, who picks the Knesset member who first tries to form a government?",
+     "options": [
+      "The president",
+      "The leader of the largest party, automatically",
+      "The outgoing prime minister",
+      "The Supreme Court"
+     ],
+     "ans": 0,
+     "exp": "Israel's president is mainly ceremonial but does choose who tries to form a government; that person then needs 61 seats.",
+     "why": [
+      "",
+      "The largest party doesn't automatically govern; someone must be tasked.",
+      "The outgoing PM has no power to choose a successor.",
+      "The courts aren't part of forming a government."
+     ]
+    },
+    {
+     "id": "Y6",
+     "type": "mcq",
+     "skill": "Evaluating claims",
+     "topic": "Evaluating claims",
+     "stem": "A party wins the most seats, 30, but can find only 55 seats of support. A rival with 24 seats builds a 62-seat coalition. Which conclusion is strongest?",
+     "options": [
+      "Majority support matters more than being the largest party",
+      "The election result was unfair because the largest party lost power",
+      "The rival coalition will certainly last its full term in office",
+      "Small parties always decide who will be prime minister"
+     ],
+     "ans": 0,
+     "exp": "Governing needs 61 of 120. The bigger party lost because it couldn't build a majority.",
+     "why": [
+      "",
+      "That's how a parliamentary system is meant to work.",
+      "Coalitions are fragile; one partner leaving can drop it below 61.",
+      "Overgeneralization: \"always\" goes beyond this one case."
+     ]
+    }
+   ]
+  },
+  {
    "name": "Set A: Avraham",
    "mode": "practice",
    "tips": [
