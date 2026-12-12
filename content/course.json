@@ -19,17 +19,8 @@
       "id": "u2",
       "dir": "unit-02-nation-and-israel-today",
       "label": "After Test 1",
-      "title": "Nation, Israel's 2026 Election and Chanukah",
-      "blurb": "Nation vs. country, how Israel became a nation before it had a country, the 2026 election results and every party, and what Chanukah teaches about Jewish identity today.",
-      "learnMix": true,
-      "recall": true
-    },
-    {
-      "id": "u3",
-      "dir": "unit-03-sinai-to-shoftim",
-      "label": "Midterm topics",
-      "title": "Sinai to the Shoftim",
-      "blurb": "The midterm topics after Lesson 2.3: Matan Torah and the Golden Calf, the rock, the 12 spies, Yehoshua and the conquest, every judge in Shoftim, and how to compare leaders.",
+      "title": "Nation, Israel Today, and Sinai to the Shoftim",
+      "blurb": "Everything after Test 1: nation vs. country, the 2026 election and every party, Chanukah, current events, then Matan Torah and the Golden Calf, the rock, the 12 spies, Yehoshua, every judge in Shoftim, and comparing leaders.",
       "learnMix": true,
       "recall": true
     }
@@ -41,14 +32,12 @@
     "mc": 45,
     "mcPer": {
       "u1": 20,
-      "u2": 10,
-      "u3": 15
+      "u2": 25
     },
     "saq": 10,
     "units": [
       "u1",
-      "u2",
-      "u3"
+      "u2"
     ],
     "format": "45 multiple choice and 10 hard short answers",
     "note": "Like Test 1: expect to use evidence and apply ideas, not repeat definitions. Short answers: 2 to 4 sentences each, with specific evidence.",

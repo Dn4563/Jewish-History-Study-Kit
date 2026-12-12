@@ -1090,5 +1090,1517 @@
    ],
    "exp": "Impeachment is not the same as removal."
   }
+ ],
+ "Arrival at Har Sinai": [
+  {
+   "q": "Which order of events is correct?",
+   "right": "Exodus, the sea, manna, then Sinai",
+   "wrong": [
+    [
+     "Sinai, then the Exodus and the sea",
+     "Sinai comes after leaving Egypt."
+    ],
+    [
+     "The sea, Sinai, then the Exodus from Egypt",
+     "They cross the sea after leaving Egypt."
+    ],
+    [
+     "Manna, the Exodus, then the crossing of the sea",
+     "Manna comes weeks after the sea."
+    ]
+   ],
+   "exp": "Leave Egypt, cross the sea, manna, and three months in, Sinai."
+  }
+ ],
+ "Kingdom of priests and a holy nation": [
+  {
+   "q": "How does 'a kingdom of priests and a holy nation' change Avraham's mission?",
+   "right": "It extends it from one family to all",
+   "wrong": [
+    [
+     "It replaces the covenant with Avraham",
+     "It builds on Avraham's covenant; it doesn't replace it."
+    ],
+    [
+     "It limits it to the priests in the Mishkan",
+     "The phrase covers the whole people."
+    ],
+    [
+     "It makes it unconditional, with no duties",
+     "It depends on keeping the covenant: 'if you keep'."
+    ]
+   ],
+   "exp": "Avraham's job of teaching righteousness now belongs to the whole nation."
+  }
+ ],
+ "Na'aseh v'Nishma": [
+  {
+   "q": "The people answered 'with one voice' and said 'we will do' before 'we will obey.' What does this show?",
+   "right": "A shared choice, with doing first",
+   "wrong": [
+    [
+     "Only Moshe and the elders agreed",
+     "'With one voice' means the whole people."
+    ],
+    [
+     "They wanted to understand before acting",
+     "Doing comes first in the phrase."
+    ],
+    [
+     "Moshe forced them to accept it",
+     "The text presents it as their own choice."
+    ]
+   ],
+   "exp": "A collective choice, and action comes before understanding."
+  }
+ ],
+ "Shared laws at Sinai": [
+  {
+   "q": "Why does your class list Sinai as a step in becoming a nation?",
+   "right": "It gave everyone the same laws",
+   "wrong": [
+    [
+     "It gave them their land",
+     "Land comes only with Yehoshua."
+    ],
+    [
+     "It ended slavery in Egypt",
+     "That was the Exodus."
+    ],
+    [
+     "It gave them their first king, Shaul",
+     "Shaul comes centuries later, after the Shoftim."
+    ]
+   ],
+   "exp": "Shared laws are one of the marks of a nation."
+  }
+ ],
+ "Forty days on the mountain": [
+  {
+   "q": "Why was Moshe away from the people when the calf was made?",
+   "right": "He was on Sinai receiving the luchot",
+   "wrong": [
+    [
+     "He was offering sacrifices in the Mishkan",
+     "The Mishkan comes after the calf in your timeline."
+    ],
+    [
+     "He had gone back to Pharaoh in Egypt",
+     "He never returned to Egypt."
+    ],
+    [
+     "He was scouting the land with the spies",
+     "The spies come later, and Moshe didn't go with them."
+    ]
+   ],
+   "exp": "His 40 days on the mountain left the people without their leader."
+  }
+ ],
+ "The people panic": [
+  {
+   "q": "Which cause best explains the Golden Calf?",
+   "right": "Fear when their leader seemed gone",
+   "wrong": [
+    [
+     "Anger at the laws of the Ten Commandments",
+     "The text ties it to Moshe's delay, not the laws."
+    ],
+    [
+     "Hunger, since the manna had stopped",
+     "Nothing says the manna stopped; the panic was about Moshe."
+    ],
+    [
+     "Aharon's order to worship an idol",
+     "The people demanded it; Aharon stalled."
+    ]
+   ],
+   "exp": "No leader in sight, so they reached for something physical."
+  }
+ ],
+ "Aharon's role": [
+  {
+   "q": "What does Aharon's line 'Tomorrow is a festival to G-d' suggest?",
+   "right": "He was trying to buy time",
+   "wrong": [
+    [
+     "He planned the calf from the start",
+     "He was stalling, not planning."
+    ],
+    [
+     "He refused to make the calf at all",
+     "He did make it from the earrings."
+    ],
+    [
+     "He was announcing the Yom Kippur fast",
+     "Yom Kippur is when the second luchot came."
+    ]
+   ],
+   "exp": "Delaying to tomorrow gave Moshe time to come back."
+  }
+ ],
+ "The calf's claim": [
+  {
+   "q": "Why is the people's claim about the calf so serious?",
+   "right": "It gives an idol credit for the Exodus",
+   "wrong": [
+    [
+     "It shows they wanted to go back to Egypt",
+     "They didn't ask to return; they credited the calf."
+    ],
+    [
+     "It means they had forgotten Moshe's name",
+     "The problem is idolatry, not memory."
+    ],
+    [
+     "It was said before they reached Sinai",
+     "It happened at Sinai, weeks after the covenant."
+    ]
+   ],
+   "exp": "The Exodus was G-d's act; giving it to a statue breaks the covenant's core."
+  }
+ ],
+ "Broken luchot": [
+  {
+   "q": "Moshe smashes the tablets right after the people turn to the calf. What does the act most likely show?",
+   "right": "The covenant had been broken",
+   "wrong": [
+    [
+     "The laws were no longer needed",
+     "New tablets were given later."
+    ],
+    [
+     "He was angry only at Aharon",
+     "The calf was the people's sin too."
+    ],
+    [
+     "G-d had cancelled the Exodus",
+     "Nothing undoes the Exodus."
+    ]
+   ],
+   "exp": "Breaking the tablets mirrors the people breaking the covenant."
+  }
+ ],
+ "The Levi'im punish": [
+  {
+   "q": "A classmate says the whole nation was destroyed for the calf. Which detail corrects this?",
+   "right": "About 3,000 were punished, not everyone",
+   "wrong": [
+    [
+     "The calf was melted and no one was punished",
+     "About 3,000 were punished by the Levi'im."
+    ],
+    [
+     "Only Aharon, who made it, was punished",
+     "The sources name about 3,000 punished, not Aharon."
+    ],
+    [
+     "G-d destroyed all but Moshe's family",
+     "Moshe pleaded, and the people survived."
+    ]
+   ],
+   "exp": "A punishment, but the nation goes on."
+  }
+ ],
+ "Moshe pleads for the people": [
+  {
+   "q": "Moshe's 'erase me from Your book' is most like which earlier moment?",
+   "right": "Avraham arguing for Sodom",
+   "wrong": [
+    [
+     "Avraham silent at the Akeida",
+     "There Avraham didn't argue at all."
+    ],
+    [
+     "Avraham sending Hagar away",
+     "That's the opposite of defending others."
+    ],
+    [
+     "Yosef settling the family in Goshen",
+     "That isn't an argument with G-d for others."
+    ]
+   ],
+   "exp": "Both leaders argue with G-d to protect other people."
+  }
+ ],
+ "Second luchot": [
+  {
+   "q": "Why does it matter that new tablets were given after the calf?",
+   "right": "The covenant was renewed after the sin",
+   "wrong": [
+    [
+     "It was the day the people left Egypt",
+     "That was in Nissan, the first month."
+    ],
+    [
+     "It marks the day the calf was first built",
+     "The calf came before; this is the renewal."
+    ],
+    [
+     "It was the first day of the seventh month",
+     "That's Rosh Hashanah."
+    ]
+   ],
+   "exp": "The covenant survives the sin, and it is given again."
+  }
+ ],
+ "Leaning on a leader and a symbol": [
+  {
+   "q": "Which later event shows the same weakness as the Golden Calf?",
+   "right": "Straying once Yehoshua was gone",
+   "wrong": [
+    [
+     "Kalev's report about the land of Canaan",
+     "Kalev showed trust, not weakness."
+    ],
+    [
+     "Avraham leaving Ur without questions",
+     "That shows trust."
+    ],
+    [
+     "Crossing the Jordan behind the Aron",
+     "That was trust in G-d's sign."
+    ]
+   ],
+   "exp": "Each time the leader is gone, the people struggle."
+  }
+ ],
+ "No water after Miriam": [
+  {
+   "q": "What sets off the episode of the rock?",
+   "right": "No water, after Miriam died",
+   "wrong": [
+    [
+     "The spies' report about giants",
+     "The spies are a separate story."
+    ],
+    [
+     "The Golden Calf at Sinai",
+     "That was decades earlier."
+    ],
+    [
+     "A war with the Canaanites",
+     "The trigger is thirst, not war."
+    ]
+   ],
+   "exp": "Thirst and complaints set it off."
+  }
+ ],
+ "Speak to the rock": [
+  {
+   "q": "What exactly did G-d tell Moshe to do at the rock in Bamidbar 20?",
+   "right": "Take the staff and speak to it",
+   "wrong": [
+    [
+     "Strike it with the staff twice",
+     "That's what Moshe did, not what he was told."
+    ],
+    [
+     "Pray silently without the people",
+     "He was to act in front of the people."
+    ],
+    [
+     "Throw a branch into the water",
+     "That's not this story."
+    ]
+   ],
+   "exp": "Speak, with the staff in hand."
+  }
+ ],
+ "Moshe strikes the rock": [
+  {
+   "q": "Water came out even though Moshe disobeyed. What does this suggest?",
+   "right": "G-d still cared for the people",
+   "wrong": [
+    [
+     "Striking was what G-d wanted all along",
+     "He was told to speak, and he was punished."
+    ],
+    [
+     "The people had stopped complaining",
+     "They complained; the water came anyway."
+    ],
+    [
+     "The rock worked without G-d's help",
+     "The water is G-d's provision."
+    ]
+   ],
+   "exp": "The people get water; Moshe pays for how he did it."
+  }
+ ],
+ "Refidim (Exodus 17)": [
+  {
+   "q": "Why can't Moshe defend himself by pointing to Exodus 17?",
+   "right": "The command was different",
+   "wrong": [
+    [
+     "At Refidim he spoke and was punished",
+     "At Refidim striking was the command."
+    ],
+    [
+     "Exodus 17 came after Bamidbar 20",
+     "Exodus 17 is earlier."
+    ],
+    [
+     "At Refidim the people didn't complain",
+     "The difference is the command, not the complaining."
+    ]
+   ],
+   "exp": "Strike at Refidim, speak in Bamidbar 20."
+  }
+ ],
+ "Moshe's punishment": [
+  {
+   "q": "Why is the punishment so heavy for one act?",
+   "right": "He failed to show G-d's power publicly",
+   "wrong": [
+    [
+     "It was really for breaking the luchot at Sinai",
+     "That isn't the reason the text gives."
+    ],
+    [
+     "He let Miriam die in the desert",
+     "Her death isn't blamed on Moshe."
+    ],
+    [
+     "The water made the people sick",
+     "The water was fine."
+    ]
+   ],
+   "exp": "'To sanctify Me' before the people: a public failure."
+  }
+ ],
+ "Explanation: he struck": [
+  {
+   "q": "Which reading of the rock focuses on the action, not his words?",
+   "right": "He struck instead of speaking",
+   "wrong": [
+    [
+     "He called the people rebels",
+     "That's about his words and anger."
+    ],
+    [
+     "He said 'shall WE bring water'",
+     "That's about his words, taking credit."
+    ],
+    [
+     "He let Aharon speak for him",
+     "That isn't one of the explanations."
+    ]
+   ],
+   "exp": "The act broke the command."
+  }
+ ],
+ "Explanation: anger": [
+  {
+   "q": "Which words of Moshe support the 'anger' reading?",
+   "right": "'Listen, you rebels'",
+   "wrong": [
+    [
+     "'Shall WE bring water?'",
+     "That supports the 'we' reading."
+    ],
+    [
+     "'Erase me from Your book'",
+     "That was after the Golden Calf."
+    ],
+    [
+     "'Chazak ve'ematz'",
+     "G-d says that to Yehoshua."
+    ]
+   ],
+   "exp": "Name-calling shows anger."
+  }
+ ],
+ "Explanation: 'we'": [
+  {
+   "q": "Why would saying 'we' be a failure 'to sanctify' G-d?",
+   "right": "It took credit that belonged to G-d",
+   "wrong": [
+    [
+     "It left out the rest of the Israelites",
+     "The issue is G-d's credit, not the people's."
+    ],
+    [
+     "It was rude to Aharon",
+     "Aharon was included in 'we'."
+    ],
+    [
+     "It broke a law from the luchot",
+     "No law from the tablets is cited."
+    ]
+   ],
+   "exp": "The miracle was G-d's; 'we' hid that."
+  }
+ ],
+ "Why Yehoshua leads": [
+  {
+   "q": "Which is the best cause-and-effect chain?",
+   "right": "The rock → Moshe barred → Yehoshua leads",
+   "wrong": [
+    [
+     "The spies → Moshe barred → Kalev leads",
+     "Kalev wasn't the leader; the rock barred Moshe."
+    ],
+    [
+     "The calf → Aharon barred → Moshe leads in",
+     "Moshe never entered the land."
+    ],
+    [
+     "Miriam dies → no leader → the Shoftim",
+     "Yehoshua comes before the Shoftim."
+    ]
+   ],
+   "exp": "The rock is why Yehoshua, not Moshe, brings them in."
+  }
+ ],
+ "One spy per tribe": [
+  {
+   "q": "Why might sending one spy per tribe make a bad report so damaging?",
+   "right": "Every tribe heard it from its own man",
+   "wrong": [
+    [
+     "The tribes had no way to talk to each other",
+     "They all heard the report in public."
+    ],
+    [
+     "Only Yehoshua's tribe believed the spies",
+     "The whole people believed the ten."
+    ],
+    [
+     "It meant Moshe went along with them",
+     "Moshe stayed and heard the report."
+    ]
+   ],
+   "exp": "Each tribe had its own witness to the fear."
+  }
+ ],
+ "What Moshe asked the spies": [
+  {
+   "q": "Moshe asked if the cities were walled and the people strong. What kind of information was this?",
+   "right": "Background for planning the conquest",
+   "wrong": [
+    [
+     "Proof that G-d would give them the land",
+     "G-d had already promised it."
+    ],
+    [
+     "A count of the Israelite tribes",
+     "They scouted Canaan, not Israel."
+    ],
+    [
+     "A list of places to put the Mishkan",
+     "The Mishkan traveled with them."
+    ]
+   ],
+   "exp": "He wanted to know what they faced."
+  }
+ ],
+ "Forty days of scouting": [
+  {
+   "q": "How is the length of the scouting linked to the punishment?",
+   "right": "One year of wandering for each day",
+   "wrong": [
+    [
+     "40 days of fasting for the people",
+     "The punishment is 40 years."
+    ],
+    [
+     "40 years of slavery back in Egypt",
+     "Egypt lasted about 400 years and came before."
+    ],
+    [
+     "40 lashes for each of the ten spies",
+     "That isn't in the story."
+    ]
+   ],
+   "exp": "40 days, 40 years."
+  }
+ ],
+ "Wadi": [
+  {
+   "q": "The spies 'came to a wadi.' What landform is that?",
+   "right": "A river valley",
+   "wrong": [
+    [
+     "A walled city",
+     "Walled cities are what they feared, not a wadi."
+    ],
+    [
+     "A mountain pass",
+     "A wadi is low ground along a river."
+    ],
+    [
+     "A desert oasis",
+     "An oasis is a desert spring; a wadi is a valley."
+    ]
+   ],
+   "exp": "Wadi = river valley."
+  }
+ ],
+ "Report in public": [
+  {
+   "q": "Why did it matter that the spies reported in front of everyone?",
+   "right": "Their fear spread to the whole people",
+   "wrong": [
+    [
+     "It let Moshe correct them privately first",
+     "There was no private report."
+    ],
+    [
+     "It proved the land wasn't fertile",
+     "They said the land was fertile."
+    ],
+    [
+     "It kept the report secret from Canaan",
+     "Speaking among Israelites isn't about Canaan."
+    ]
+   ],
+   "exp": "A public report meant a public panic."
+  }
+ ],
+ "Milk and honey": [
+  {
+   "q": "Which part of the spies' report did all twelve agree on?",
+   "right": "The land was rich",
+   "wrong": [
+    [
+     "The people there were weak",
+     "They said the people were strong."
+    ],
+    [
+     "The cities had no walls",
+     "They said the cities were big and walled."
+    ],
+    [
+     "Israel would win easily",
+     "Only Kalev and Yehoshua said they could win."
+    ]
+   ],
+   "exp": "Everyone agreed it flowed with milk and honey."
+  }
+ ],
+ "Giants and grasshoppers": [
+  {
+   "q": "What does 'we looked like grasshoppers' reveal about the ten spies?",
+   "right": "They judged by size and forgot G-d",
+   "wrong": [
+    [
+     "They had counted the enemy soldiers",
+     "It's a feeling, not a count."
+    ],
+    [
+     "They thought the land was poor",
+     "They praised the land."
+    ],
+    [
+     "They wanted to fight right away",
+     "They said there was no chance."
+    ]
+   ],
+   "exp": "Fear made them small in their own eyes."
+  }
+ ],
+ "Kalev": [
+  {
+   "q": "How does Kalev's view differ from the other ten spies'?",
+   "right": "Same facts, but he trusted G-d",
+   "wrong": [
+    [
+     "He said the land was poor",
+     "He agreed the land was good."
+    ],
+    [
+     "He said the cities had no walls",
+     "He didn't dispute the facts."
+    ],
+    [
+     "He wanted to go back to Egypt",
+     "That's the opposite of Kalev."
+    ]
+   ],
+   "exp": "The facts were shared; the trust wasn't."
+  }
+ ],
+ "40 years of wandering": [
+  {
+   "q": "Why did a new generation, not the one from Egypt, enter the land?",
+   "right": "The old one died in the desert",
+   "wrong": [
+    [
+     "The older one chose to stay in Egypt",
+     "They left Egypt together."
+    ],
+    [
+     "The older one went back to Sinai",
+     "They wandered; they didn't return."
+    ],
+    [
+     "Moshe sent the older one to Goshen",
+     "Goshen was in Egypt, long before."
+    ]
+   ],
+   "exp": "Only Yehoshua and Kalev of that generation enter."
+  }
+ ],
+ "Tisha B'Av": [
+  {
+   "q": "Tradition links the spies to Tisha B'Av. What kind of claim is this?",
+   "right": "A later tradition, not the Torah text",
+   "wrong": [
+    [
+     "A date written in the spies story itself",
+     "The Torah text doesn't name the date."
+    ],
+    [
+     "A rule from the luchot",
+     "It isn't from the Ten Commandments."
+    ],
+    [
+     "Moshe's command to the people",
+     "It's a tradition, not a command."
+    ]
+   ],
+   "exp": "The link comes from tradition."
+  }
+ ],
+ "Moshe's job": [
+  {
+   "q": "Which task belonged to Moshe rather than Yehoshua?",
+   "right": "Receiving the laws at Sinai",
+   "wrong": [
+    [
+     "Dividing the land among the tribes",
+     "That was Yehoshua."
+    ],
+    [
+     "Crossing the Jordan into the land",
+     "That was Yehoshua."
+    ],
+    [
+     "Conquering Yericho",
+     "Yehoshua led that."
+    ]
+   ],
+   "exp": "Moshe: liberation, identity, laws."
+  }
+ ],
+ "Yehoshua's job": [
+  {
+   "q": "Why did the people need a different kind of leader after Moshe?",
+   "right": "The next job was conquest",
+   "wrong": [
+    [
+     "They needed new laws from Sinai",
+     "The laws were already given."
+    ],
+    [
+     "They needed to leave Egypt again",
+     "They had left 40 years earlier."
+    ],
+    [
+     "They needed a king to rule them",
+     "Kings come much later, with Shaul."
+    ]
+   ],
+   "exp": "A liberator, then a conqueror."
+  }
+ ],
+ "Yehoshua's training": [
+  {
+   "q": "Which fact best shows Yehoshua was prepared to lead?",
+   "right": "He was Moshe's student and a loyal spy",
+   "wrong": [
+    [
+     "He was Aharon's son and a priest",
+     "He was Moshe's student, not Aharon's son."
+    ],
+    [
+     "He was the oldest of the twelve tribes",
+     "Age isn't the reason given."
+    ],
+    [
+     "He had been king in Canaan before",
+     "There was no king."
+    ]
+   ],
+   "exp": "Training and loyalty."
+  }
+ ],
+ "Laying on of hands": [
+  {
+   "q": "Why would Moshe appoint Yehoshua publicly, by laying hands on him?",
+   "right": "So everyone knew who led next",
+   "wrong": [
+    [
+     "So Yehoshua could become a priest",
+     "It's a leadership handover."
+    ],
+    [
+     "So the tribes could vote on it",
+     "There was no vote."
+    ],
+    [
+     "To make him king of Israel",
+     "Shaul is the first king."
+    ]
+   ],
+   "exp": "A clear, public succession, unlike after Yehoshua."
+  }
+ ],
+ "Chazak ve'ematz": [
+  {
+   "q": "Why would G-d tell Yehoshua 'be strong and courageous' at this moment?",
+   "right": "He faced a war for the land",
+   "wrong": [
+    [
+     "He had just been punished at the rock",
+     "That was Moshe."
+    ],
+    [
+     "He was about to receive new laws",
+     "The laws came at Sinai."
+    ],
+    [
+     "He was the people's first king",
+     "He wasn't a king."
+    ]
+   ],
+   "exp": "Conquest takes courage."
+  }
+ ],
+ "Around 1200 BCE": [
+  {
+   "q": "Which event does your class date to about 1200 BCE?",
+   "right": "The start of the conquest",
+   "wrong": [
+    [
+     "The Exodus from Egypt",
+     "That came over 40 years earlier."
+    ],
+    [
+     "Avraham leaving Ur for Canaan",
+     "Far earlier."
+    ],
+    [
+     "Shaul becoming king",
+     "That comes after the Shoftim."
+    ]
+   ],
+   "exp": "About 1200 BCE: the conquest starts."
+  }
+ ],
+ "Why the conquest mattered": [
+  {
+   "q": "According to your notes, why was the conquest about religion as well as land?",
+   "right": "Canaanite paganism influenced Israel",
+   "wrong": [
+    [
+     "The Canaanites had taken the luchot",
+     "Nothing says so."
+    ],
+    [
+     "The Mishkan had been captured by the Canaanites",
+     "It traveled with Israel."
+    ],
+    [
+     "The Canaanites refused to trade",
+     "Trade isn't the reason given."
+    ]
+   ],
+   "exp": "Paganism was a pull on the Israelites."
+  }
+ ],
+ "Rachav": [
+  {
+   "q": "How is Rachav's help different from the first spies story?",
+   "right": "An outsider helps the spies succeed",
+   "wrong": [
+    [
+     "She reports them to Pharaoh",
+     "Pharaoh is in Egypt."
+    ],
+    [
+     "She tells them the land is poor",
+     "That isn't her role."
+    ],
+    [
+     "She leads the tribes across the Jordan",
+     "Yehoshua led; the Aron went first."
+    ]
+   ],
+   "exp": "This time the scouting mission works."
+  }
+ ],
+ "The Jordan stops": [
+  {
+   "q": "The Jordan stops for the Aron as the sea once split. What does the parallel suggest?",
+   "right": "G-d is with the new leader too",
+   "wrong": [
+    [
+     "Yehoshua is greater than Moshe",
+     "A parallel doesn't rank them."
+    ],
+    [
+     "The people have to go back to Egypt",
+     "They are entering the land."
+    ],
+    [
+     "The Aron was now worshipped as an idol",
+     "The Aron leads them; it isn't an idol."
+    ]
+   ],
+   "exp": "Same kind of miracle, new leader."
+  }
+ ],
+ "12 stones at Gilgal": [
+  {
+   "q": "Why would leaders set up a stone memorial after crossing?",
+   "right": "So later generations remember",
+   "wrong": [
+    [
+     "To mark the border with Egypt",
+     "Gilgal is in the land, far from Egypt."
+    ],
+    [
+     "To lay the base of the first Temple",
+     "The Temple is centuries later."
+    ],
+    [
+     "To worship the stones",
+     "A memorial isn't an idol."
+    ]
+   ],
+   "exp": "A reminder for the future."
+  }
+ ],
+ "Yericho's walls": [
+  {
+   "q": "Why is Yericho's fall a fitting start after the spies' fear?",
+   "right": "Walls they feared fell",
+   "wrong": [
+    [
+     "Yericho had no walls at all",
+     "Its walls fell; it had them."
+    ],
+    [
+     "Kalev conquered it alone",
+     "That isn't in the story."
+    ],
+    [
+     "It was the last city taken",
+     "It comes early, right after the Jordan."
+    ]
+   ],
+   "exp": "The spies feared walled cities; the first one falls."
+  }
+ ],
+ "Ai and Achan": [
+  {
+   "q": "Ai is lost because of one man's sin. Which idea from the Shoftim does this show?",
+   "right": "Collective responsibility",
+   "wrong": [
+    [
+     "A rash vow",
+     "That's Yiftach."
+    ],
+    [
+     "Unity only in crisis",
+     "Close, but the point is one sin hurting all."
+    ],
+    [
+     "A leader with no successor",
+     "That's Yehoshua's ending."
+    ]
+   ],
+   "exp": "One person's sin affects the whole people."
+  }
+ ],
+ "The Givonim": [
+  {
+   "q": "What does the Givonim story warn a new nation about?",
+   "right": "Checking facts before a treaty",
+   "wrong": [
+    [
+     "Never making peace with anyone",
+     "Too broad; the issue was the trick."
+    ],
+    [
+     "Trusting spies over leaders",
+     "That isn't the lesson here."
+    ],
+    [
+     "Leaving the land to the people living there",
+     "That isn't what happens."
+    ]
+   ],
+   "exp": "They were fooled into a treaty."
+  }
+ ],
+ "Covenant at Shechem": [
+  {
+   "q": "Renewing the covenant at Shechem is most like which idea from Test 1?",
+   "right": "Each generation renews the covenant",
+   "wrong": [
+    [
+     "The covenant was a one-time deal with Avraham",
+     "It's renewed, so not one-time."
+    ],
+    [
+     "Only Avraham's family is bound",
+     "It binds the whole nation."
+    ],
+    [
+     "A covenant is a private belief",
+     "It's public and shared."
+    ]
+   ],
+   "exp": "Like Deuteronomy 27: each generation takes it on."
+  }
+ ],
+ "No successor": [
+  {
+   "q": "What was the main effect of Yehoshua naming no successor?",
+   "right": "The era of the Shoftim",
+   "wrong": [
+    [
+     "Moshe returned to lead",
+     "Moshe had died."
+    ],
+    [
+     "Kalev became the first king",
+     "Shaul is the first king."
+    ],
+    [
+     "The tribes went back to Egypt",
+     "They stayed in the land."
+    ]
+   ],
+   "exp": "No central leader, so local judges."
+  }
+ ],
+ "The Shoftim cycle": [
+  {
+   "q": "In the cycle, what comes right after the people abandon G-d for idols?",
+   "right": "Oppression",
+   "wrong": [
+    [
+     "A leader is sent",
+     "The leader comes after they cry out."
+    ],
+    [
+     "Peace and rest",
+     "Peace comes after liberation."
+    ],
+    [
+     "They cry out",
+     "Oppression comes first, then crying out."
+    ]
+   ],
+   "exp": "Idolatry, then an enemy oppresses them."
+  }
+ ],
+ "Shofet": [
+  {
+   "q": "How is a shofet different from Moshe?",
+   "right": "Local and temporary, not national",
+   "wrong": [
+    [
+     "A shofet gave the people new laws",
+     "Moshe received the laws."
+    ],
+    [
+     "A shofet was always a priest",
+     "Judges came from many tribes and roles."
+    ],
+    [
+     "A shofet ruled as a king",
+     "They weren't kings."
+    ]
+   ],
+   "exp": "Moshe led everyone; a shofet led one region for a time."
+  }
+ ],
+ "No king in Israel": [
+  {
+   "q": "What problem does the refrain 'each man did what was right in his own eyes' point to?",
+   "right": "No shared leadership or order",
+   "wrong": [
+    [
+     "Too many kings at once",
+     "There were none."
+    ],
+    [
+     "They had not yet entered the land",
+     "They were living in the land."
+    ],
+    [
+     "Too much obedience to Moshe",
+     "Moshe had died."
+    ]
+   ],
+   "exp": "No central leader, no shared order."
+  }
+ ],
+ "Unity only in crisis": [
+  {
+   "q": "Which pattern in Shoftim supports 'unity only in crisis'?",
+   "right": "Tribes rally only under oppression",
+   "wrong": [
+    [
+     "Tribes unite every year at Shechem",
+     "No yearly gathering in the sources."
+    ],
+    [
+     "Judges rule for life over all tribes",
+     "Judges are local and temporary."
+    ],
+    [
+     "The people stay loyal in peace",
+     "In peace they drift to idols."
+    ]
+   ],
+   "exp": "They unite when attacked, then drift apart."
+  }
+ ],
+ "Collective responsibility": [
+  {
+   "q": "In Shoftim the whole people is oppressed for the idolatry. Which idea is this?",
+   "right": "Collective responsibility",
+   "wrong": [
+    [
+     "Chosenness as perfection",
+     "Chosen never meant perfect."
+    ],
+    [
+     "Leadership versus responsibility",
+     "That asks if leaders make people better."
+    ],
+    [
+     "Unity only in crisis",
+     "That's about when they unite."
+    ]
+   ],
+   "exp": "Everyone pays for the people's choices."
+  }
+ ],
+ "Leadership vs. responsibility": [
+  {
+   "q": "Your notes say 'it's not their responsibility to force me.' Which view is that?",
+   "right": "The people must do the work",
+   "wrong": [
+    [
+     "Leaders are to blame for everything",
+     "The opposite view."
+    ],
+    [
+     "The people need a king to obey",
+     "That isn't what the note says."
+    ],
+    [
+     "Only judges can keep the covenant",
+     "Everyone has a share."
+    ]
+   ],
+   "exp": "Leaders teach; people choose."
+  }
+ ],
+ "Otniel": [
+  {
+   "q": "Why might Otniel be a fitting first judge?",
+   "right": "He's family of Kalev, a loyal spy",
+   "wrong": [
+    [
+     "He was Moshe's son and heir",
+     "He was Kalev's nephew."
+    ],
+    [
+     "He made himself king over the tribes",
+     "That's Avimelech."
+    ],
+    [
+     "He was a nazir",
+     "That's Shimshon."
+    ]
+   ],
+   "exp": "A link to the faithful generation."
+  }
+ ],
+ "Ehud": [
+  {
+   "q": "Which judge won through a hidden weapon rather than an army?",
+   "right": "Ehud",
+   "wrong": [
+    [
+     "Gideon",
+     "He used 300 men."
+    ],
+    [
+     "Devorah",
+     "She sent Barak with an army."
+    ],
+    [
+     "Shamgar",
+     "He used an ox goad against 600."
+    ]
+   ],
+   "exp": "Ehud's hidden sword killed Eglon."
+  }
+ ],
+ "Shamgar": [
+  {
+   "q": "What do Shamgar's ox goad and Gideon's 300 men have in common?",
+   "right": "Weak means, big wins",
+   "wrong": [
+    [
+     "Both fought against Moav",
+     "Shamgar fought Philistines; Gideon, Midian."
+    ],
+    [
+     "Both became kings",
+     "Neither did."
+    ],
+    [
+     "Both made a rash vow",
+     "That's Yiftach."
+    ]
+   ],
+   "exp": "Small means, large victories."
+  }
+ ],
+ "Devorah": [
+  {
+   "q": "How is Devorah different from most judges?",
+   "right": "A prophet as well as a judge",
+   "wrong": [
+    [
+     "She made herself queen",
+     "She judged; she wasn't a queen."
+    ],
+    [
+     "She fought Sisera alone with a sword",
+     "She sent Barak; Yael killed Sisera."
+    ],
+    [
+     "She led only in peace",
+     "She led in a crisis."
+    ]
+   ],
+   "exp": "Prophet and judge."
+  }
+ ],
+ "Yael": [
+  {
+   "q": "Who finishes Devorah's victory over Sisera?",
+   "right": "Yael",
+   "wrong": [
+    [
+     "Barak",
+     "He led the army; Yael killed Sisera."
+    ],
+    [
+     "Ehud",
+     "He killed Eglon of Moav."
+    ],
+    [
+     "Kalev",
+     "Kalev is from Yehoshua's time."
+    ]
+   ],
+   "exp": "Yael and the tent peg."
+  }
+ ],
+ "Gideon": [
+  {
+   "q": "Gideon wins with only 300 men. What does this suggest the victory depended on?",
+   "right": "G-d, not army size",
+   "wrong": [
+    [
+     "Gideon being crowned king",
+     "He refused to be king."
+    ],
+    [
+     "A treaty with Midian",
+     "He fought them."
+    ],
+    [
+     "Help from the Philistines",
+     "That isn't in the story."
+    ]
+   ],
+   "exp": "Few men, so the win is G-d's."
+  }
+ ],
+ "Gideon's ephod": [
+  {
+   "q": "Gideon's ephod becoming an idol shows which stage of the cycle starting again?",
+   "right": "Abandonment",
+   "wrong": [
+    [
+     "Liberation",
+     "That had just happened."
+    ],
+    [
+     "Crying out to G-d",
+     "That comes after oppression."
+    ],
+    [
+     "Peace",
+     "Peace is what they lose; worshipping the ephod is abandonment."
+    ]
+   ],
+   "exp": "Even after a great judge, the cycle restarts."
+  }
+ ],
+ "Avimelech": [
+  {
+   "q": "Why is Avimelech a negative example?",
+   "right": "He grabbed power by murder",
+   "wrong": [
+    [
+     "He refused to be king",
+     "That's Gideon."
+    ],
+    [
+     "He fought to free the people from Midian",
+     "That's Gideon; Avimelech fought his brothers."
+    ],
+    [
+     "He was chosen by G-d",
+     "He made himself king."
+    ]
+   ],
+   "exp": "Self-made king through murder."
+  }
+ ],
+ "Yiftach": [
+  {
+   "q": "What lesson does Yiftach's vow teach a leader?",
+   "right": "Think before you promise",
+   "wrong": [
+    [
+     "Never fight Ammon",
+     "The war isn't the problem."
+    ],
+    [
+     "Let others lead battles",
+     "He led and won."
+    ],
+    [
+     "Always ask the people first",
+     "That isn't the lesson."
+    ]
+   ],
+   "exp": "A careless vow, a terrible cost."
+  }
+ ],
+ "Shimshon": [
+  {
+   "q": "Why is Shimshon's story a warning even though he was strong?",
+   "right": "His strength depended on his vow",
+   "wrong": [
+    [
+     "He refused to fight the Philistines",
+     "He fought them all his life."
+    ],
+    [
+     "He made himself king",
+     "That's Avimelech."
+    ],
+    [
+     "He tested G-d with a fleece",
+     "That's Gideon."
+    ]
+   ],
+   "exp": "Break the nazir vow, lose the strength."
+  }
+ ],
+ "Minor judges": [
+  {
+   "q": "A test lists Tola, Yair and Elon. What are they?",
+   "right": "Minor judges",
+   "wrong": [
+    [
+     "Spies sent by Moshe",
+     "Those aren't the spies' names."
+    ],
+    [
+     "Kings after Shaul",
+     "They aren't kings."
+    ],
+    [
+     "Canaanite generals",
+     "Sisera is the general."
+    ]
+   ],
+   "exp": "Judges with short stories."
+  }
+ ],
+ "Shmuel": [
+  {
+   "q": "Why does Shmuel mark the end of the Shoftim period?",
+   "right": "He anoints the first king",
+   "wrong": [
+    [
+     "He conquers Yericho's walls with Yehoshua",
+     "That's Yehoshua's time."
+    ],
+    [
+     "He leads the Exodus",
+     "That's Moshe."
+    ],
+    [
+     "He is Gideon's son",
+     "That's Avimelech."
+    ]
+   ],
+   "exp": "From judges to kings."
+  }
+ ],
+ "Avraham as leader": [
+  {
+   "q": "How is Avraham's leadership different from Moshe's?",
+   "right": "A family, not a nation",
+   "wrong": [
+    [
+     "He never argued with G-d",
+     "He argued at Sodom."
+    ],
+    [
+     "He gave the people laws",
+     "That's Moshe."
+    ],
+    [
+     "He led armies in conquest",
+     "That's Yehoshua."
+    ]
+   ],
+   "exp": "Avraham led a household; Moshe led a nation."
+  }
+ ],
+ "Moshe as leader": [
+  {
+   "q": "Which pair of events shows Moshe as the people's advocate?",
+   "right": "The Golden Calf and the spies",
+   "wrong": [
+    [
+     "The rock and the people's complaints about water",
+     "At the rock he failed."
+    ],
+    [
+     "Yericho and Ai",
+     "Those are Yehoshua's battles."
+    ],
+    [
+     "Sodom and the Akeida",
+     "Those are Avraham's stories."
+    ]
+   ],
+   "exp": "He pleaded for the people both times."
+  }
+ ],
+ "Aharon as leader": [
+  {
+   "q": "Which weakness does Aharon show at the Golden Calf?",
+   "right": "Going along with the crowd",
+   "wrong": [
+    [
+     "Calling the people rebels in anger",
+     "That's Moshe at the rock."
+    ],
+    [
+     "Fear of the giants",
+     "That's the ten spies."
+    ],
+    [
+     "A rash vow",
+     "That's Yiftach."
+    ]
+   ],
+   "exp": "Keeping the peace turned into giving in."
+  }
+ ],
+ "Yehoshua as leader": [
+  {
+   "q": "Which is Yehoshua's main strength and main weakness?",
+   "right": "Conquest, but no successor",
+   "wrong": [
+    [
+     "Laws, but anger at the rock",
+     "That's Moshe."
+    ],
+    [
+     "Peace, but going along with the crowd",
+     "That's Aharon."
+    ],
+    [
+     "Family example, but silence at the Akeida",
+     "That's Avraham."
+    ]
+   ],
+   "exp": "Won the land; left no one to lead after him."
+  }
+ ],
+ "The Shoftim as leaders": [
+  {
+   "q": "Why was the Shoftim system unstable?",
+   "right": "Each leader was local and temporary",
+   "wrong": [
+    [
+     "Each judge was a king for life",
+     "They weren't kings."
+    ],
+    [
+     "They had no enemies to fight",
+     "They always fought enemies."
+    ],
+    [
+     "They followed Moshe's direct orders",
+     "Moshe had died long before."
+    ]
+   ],
+   "exp": "No lasting, central leadership."
+  }
+ ],
+ "From family to king": [
+  {
+   "q": "Which order of leadership is correct?",
+   "right": "Family, nation, judges, king",
+   "wrong": [
+    [
+     "King, judges, nation, family",
+     "That's reversed."
+    ],
+    [
+     "Judges, family, king, nation",
+     "Out of order."
+    ],
+    [
+     "Nation, king, family, judges",
+     "Out of order."
+    ]
+   ],
+   "exp": "Avraham, Moshe and Yehoshua, the Shoftim, Shaul."
+  }
+ ],
+ "Leaderless moments": [
+  {
+   "q": "Which two moments fit the pattern 'the people struggle when their leader is gone'?",
+   "right": "The calf and after Yehoshua",
+   "wrong": [
+    [
+     "Sinai and the Jordan crossing",
+     "Both had a leader present."
+    ],
+    [
+     "Kalev's report and Yericho",
+     "Leaders were present."
+    ],
+    [
+     "The Exodus and the manna",
+     "Moshe was leading."
+    ]
+   ],
+   "exp": "Moshe on the mountain; Yehoshua dead."
+  }
  ]
 }

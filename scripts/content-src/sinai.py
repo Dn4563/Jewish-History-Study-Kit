@@ -1,4 +1,4 @@
-"""Midterm topics after Lesson 2.3: Sinai and the Golden Calf, the rock, the 12 spies, Yehoshua and the conquest, the Shoftim,
+"""Part of After Test 1 (u2.py adds these as decks 6-11; not a unit of its own). Midterm topics after Lesson 2.3: Sinai and the Golden Calf, the rock, the 12 spies, Yehoshua and the conquest, the Shoftim,
 and leadership compared.
 Sources (David's Drive):
   "JH Class Notes - US Embassy Mandate Israeli Parties Spies Moshe-Yehoshua Shoftim Midterm Topics" (David's own notes:
@@ -6,8 +6,6 @@ Sources (David's Drive):
   "Main topics Judaics Midterm Study Guide" (the class's shared study guide: the Golden Calf, the rock, Yehoshua's events,
     each judge, leadership compared, the timeline). Details only in the shared guide are listed in Watch out.
 No classmates' names on the site."""
-DIR = "unit-03-sinai-to-shoftim"
-KEY = "S"
 
 DECKS = [
  ("Sinai and the Golden Calf", "Three months after leaving Egypt the people reach Har Sinai and accept the covenant together. Only weeks later they build a calf of gold. The lesson your class draws: a people that had just said 'we will do' still leaned on a human leader and something they could see.", [
@@ -442,7 +440,7 @@ WATCH = """# Watch out
 
 Notes where your sources disagree, are easy to misread, or need checking. Each starts with the deck it belongs to.
 
-- (deck 1) Sources (whole unit): your class notes (the spies 11/16, Moshe and Yehoshua 12/2, the Shoftim cycle 12/3, the list of 15 midterm topics) and the class's shared midterm study guide. Your own notes don't cover the Golden Calf, the rock, Yehoshua's main events or the individual judges; those cards come only from the shared guide (VERIFY against your Tanakh readings if anything differs).
+- (deck 1) Sources (Sinai to the Shoftim decks): your class notes (the spies 11/16, Moshe and Yehoshua 12/2, the Shoftim cycle 12/3, the list of 15 midterm topics) and the class's shared midterm study guide. Your own notes don't cover the Golden Calf, the rock, Yehoshua's main events or the individual judges; those cards come only from the shared guide (VERIFY against your Tanakh readings if anything differs).
 - (deck 1) The shared guide puts the Mishkan after the Golden Calf in its timeline. Your Test 1 cards list the Mishkan as the fifth step of becoming a nation; both agree it comes after Sinai.
 - (deck 3) "They looked like giants and we looked like grasshoppers" is the class wording, not an exact translation of the verse.
 - (deck 4) The guide says the conquest began "around 1200 BCE"; dates this early are estimates.

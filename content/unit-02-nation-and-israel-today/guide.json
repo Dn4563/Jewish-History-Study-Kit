@@ -35,6 +35,55 @@
     "Find the key partner: who, if they leave, drops it below 61?",
     "Ask what that partner gains (ministries, influence) and risks (its voters)"
    ]
+  },
+  {
+   "id": "S1",
+   "deck": 6,
+   "title": "Timeline: Avraham to Shaul",
+   "steps": [
+    "Avraham in Ur and Charan; the covenant",
+    "Yitzchak, then Yaakov and the 12 sons",
+    "Yosef in Egypt; the family settles in Goshen",
+    "A new Pharaoh and slavery",
+    "Moshe, the plagues and the Exodus",
+    "The sea crossing and the manna",
+    "Matan Torah at Sinai",
+    "The Golden Calf and the second luchot",
+    "The Mishkan",
+    "The 12 spies and the 40 years in the wilderness",
+    "The rock",
+    "Moshe dies; Yehoshua takes over",
+    "Crossing the Jordan; the conquest (about 1200 BCE)",
+    "Dividing the land",
+    "The Shoftim cycle",
+    "Shmuel, then Shaul as the first king"
+   ]
+  },
+  {
+   "id": "S2",
+   "deck": 8,
+   "title": "From the spies to Yehoshua",
+   "steps": [
+    "Moshe sends one spy per tribe for 40 days",
+    "Ten report giants and walled cities; Kalev and Yehoshua trust G-d",
+    "The people cry (tradition: Tisha B'Av)",
+    "40 years of wandering, a year for each day",
+    "Near the end, the rock: Moshe strikes instead of speaking",
+    "Moshe can't enter, so his student Yehoshua leads them across the Jordan"
+   ]
+  },
+  {
+   "id": "S3",
+   "deck": 10,
+   "title": "The Shoftim cycle",
+   "steps": [
+    "Peace",
+    "Abandonment: the people turn to idols",
+    "Oppression by an enemy",
+    "Crying out to G-d",
+    "A leader (shofet) rises",
+    "Liberation, then peace again, and the cycle repeats"
+   ]
   }
  ],
  "tables": [
@@ -191,6 +240,135 @@
      "One more candle each night (Talmud)"
     ]
    ]
+  },
+  {
+   "title": "Two water stories",
+   "deck": 7,
+   "rows": [
+    [
+     "",
+     "Exodus 17 (Refidim)",
+     "Bamidbar 20"
+    ],
+    [
+     "Command",
+     "Strike the rock",
+     "Speak to the rock"
+    ],
+    [
+     "What Moshe did",
+     "Struck it",
+     "Struck it twice, saying 'shall WE…'"
+    ],
+    [
+     "Result",
+     "Water, no punishment",
+     "Water, but Moshe and Aharon can't enter the land"
+    ]
+   ]
+  },
+  {
+   "title": "The judges",
+   "deck": 10,
+   "rows": [
+    [
+     "Judge",
+     "Enemy",
+     "Remember"
+    ],
+    [
+     "Otniel",
+     "Aram",
+     "Kalev's nephew; the first judge"
+    ],
+    [
+     "Ehud",
+     "Moav (King Eglon)",
+     "Left-handed; hidden sword"
+    ],
+    [
+     "Shamgar",
+     "Philistines",
+     "600 with an ox goad"
+    ],
+    [
+     "Devorah (with Barak)",
+     "Canaanites (Yavin, general Sisera)",
+     "Prophet under a palm; Yael's tent peg"
+    ],
+    [
+     "Gideon",
+     "Midian",
+     "Fleece; 300 men, shofars and torches; refused to be king; the ephod"
+    ],
+    [
+     "Avimelech",
+     "His own brothers",
+     "Made himself king; not a true judge"
+    ],
+    [
+     "Yiftach",
+     "Ammon",
+     "Rash vow cost his daughter"
+    ],
+    [
+     "Shimshon",
+     "Philistines",
+     "Nazir; Delilah; the temple"
+    ],
+    [
+     "Tola, Yair, Ivtzan, Elon, Avdon",
+     "",
+     "Minor judges"
+    ],
+    [
+     "Eli, then Shmuel",
+     "",
+     "Shmuel, the last judge, anoints Shaul"
+    ]
+   ]
+  },
+  {
+   "title": "Leaders compared",
+   "deck": 11,
+   "rows": [
+    [
+     "Leader",
+     "Led",
+     "Strength",
+     "Weakness"
+    ],
+    [
+     "Avraham",
+     "A family",
+     "Leads by example; argues for Sodom",
+     "Silent about Hagar and at the Akeida"
+    ],
+    [
+     "Moshe",
+     "The whole nation",
+     "Liberator, lawgiver, advocate after the calf and spies",
+     "The rock"
+    ],
+    [
+     "Aharon",
+     "Beside Moshe",
+     "Peacemaker",
+     "Went along with the crowd: the calf"
+    ],
+    [
+     "Yehoshua",
+     "The nation in war",
+     "Strong and courageous; conquers and divides the land",
+     "Names no successor"
+    ],
+    [
+     "The Shoftim",
+     "Local tribes, in a crisis",
+     "Rise when needed",
+     "Temporary; unstable after each dies"
+    ]
+   ]
   }
  ],
  "cheat": [
@@ -200,7 +378,13 @@
    "items": [
     "A nation is who the people are; a country is who governs the land. Israel was a nation at Sinai before it had a country.",
     "2026: Likud was largest, but no bloc reached 61, so red lines decide who can govern.",
-    "Chanukah: stand up for Judaism openly; shared holidays hold a nation together across countries."
+    "Chanukah: stand up for Judaism openly; shared holidays hold a nation together across countries.",
+    "Sinai turns Avraham's family covenant into a covenant with the whole nation: 'a kingdom of priests and a holy nation'.",
+    "Weeks after Na'aseh v'Nishma, the calf shows the people still leaned on a human leader and a physical symbol.",
+    "The rock: Moshe was told to speak and struck instead, so Yehoshua leads the people in.",
+    "The spies: same facts, different trust; the generation wanders 40 years.",
+    "Shoftim: no central leader, so the same cycle keeps repeating.",
+    "Leadership moves from family, to nation, to local judges, to a king."
    ]
   },
   {
@@ -212,7 +396,13 @@
     "Nation-state: one nation with its own country",
     "Bloc: parties that usually back the same prime minister",
     "Red line: a partner a party refuses to sit with",
-    "Mesorah: the tradition handed down generation to generation"
+    "Mesorah: the tradition handed down generation to generation",
+    "Na'aseh v'Nishma: 'we will do and we will obey', said with one voice",
+    "Luchot: the stone tablets (second set on Yom Kippur)",
+    "Chazak ve'ematz: 'be strong and courageous', said to Yehoshua",
+    "Shofet: a temporary, local leader who rises in a crisis",
+    "Wadi: a river valley",
+    "Collective responsibility: the whole people shares the consequences"
    ]
   },
   {
@@ -251,7 +441,12 @@
    "items": [
     "Threshold → small parties merge or risk wasted votes (Blue and White may miss it)",
     "Red lines (Bennett, Eisenkot, Reservists) → fewer possible coalitions",
-    "One more candle each night → adding light daily, a model for passing on tradition"
+    "One more candle each night → adding light daily, a model for passing on tradition",
+    "Moshe seems late → panic → the Golden Calf → broken luchot → Moshe pleads → second luchot",
+    "Spies' public report → the people cry → 40 years, a year per day",
+    "Striking the rock → Moshe barred → Yehoshua leads",
+    "No successor → the Shoftim → peace, idols, oppression, crying out, judge, liberation",
+    "'No king in Israel' → Shmuel anoints Shaul"
    ]
   },
   {
@@ -271,7 +466,42 @@
    "items": [
     "A poll or exit poll is a snapshot, not a result",
     "One country can hold many nations; a nation can exist without a country",
-    "Ra'am joined a coalition in 2021 but sits in neither camp"
+    "Ra'am joined a coalition in 2021 but sits in neither camp",
+    "At Refidim striking was right; in Bamidbar 20 it was wrong. The command is what differs.",
+    "All 12 spies agreed the land was rich; they disagreed about whether they could win.",
+    "Avimelech is not a true judge.",
+    "Aharon didn't plan the calf: he stalled ('Tomorrow is a festival to G-d').",
+    "Yehoshua appointed publicly; he himself named no successor."
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Exodus 17: told to strike",
+     "Bamidbar 20: told to speak"
+    ],
+    [
+     "Ten spies: giants and grasshoppers",
+     "Kalev and Yehoshua: we can win with G-d"
+    ],
+    [
+     "Moshe: liberator and lawgiver",
+     "Yehoshua: conqueror who divides the land"
+    ],
+    [
+     "Gideon: refuses to be king",
+     "Avimelech: makes himself king by murder"
+    ],
+    [
+     "Moshe after the calf: pleads for his people",
+     "Avraham at Sodom: pleads for strangers"
+    ]
    ]
   }
  ],
@@ -280,6 +510,12 @@
   "Election": 2,
   "Parties": 3,
   "Chanukah": 4,
-  "Current events": 5
+  "Current events": 5,
+  "Sinai and the calf": 6,
+  "The rock": 7,
+  "The spies": 8,
+  "Yehoshua": 9,
+  "Shoftim": 10,
+  "Leadership": 11
  }
 }

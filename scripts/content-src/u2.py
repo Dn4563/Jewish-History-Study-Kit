@@ -1,4 +1,5 @@
-"""After Test 1: Nation and country, Israel's 2026 election and parties, and Chanukah.
+"""After Test 1: Nation and country, Israel's 2026 election and parties, Chanukah, current events, and (decks 6-11, from
+sinai.py) Sinai to the Shoftim. The class treats everything after Test 1 as one section.
 Sources (David's Drive, School 2026-27 / Jewish Studies):
   Unit 2 - Becoming a Nation / "Nation & Country - Judaics" (David's paper: Britannica, VOA, Oxford)
   Israel's Election 2026 / "Israel Election 2026 - 10th grade honors" (David's JTA tracker assignment) and
@@ -360,3 +361,24 @@ Notes where your sources disagree, are easy to misread, or need checking. Each s
 - (deck 3) Bennett leads Beyachad; Lapid's Yesh Atid is part of it. Eisenkot leads Yashar. Golan leads the Democrats.
 - (deck 4) The Chanukah article itself is not in your Drive; these cards come from your written answers about it, which name only two of the four officials (VERIFY the other two from the article).
 """
+
+
+# Decks 6-11: Sinai to the Shoftim (sinai.py), part of this same section.
+import re as _re
+import review as _review
+import sinai as _S
+_OFF = len(DECKS)
+DECKS += _S.DECKS
+GUIDE["flows"] += [dict(f, deck=f["deck"] + _OFF) for f in _S.GUIDE["flows"]]
+GUIDE["tables"] += [dict(t, deck=t["deck"] + _OFF) for t in _S.GUIDE["tables"]]
+TOPICDECK.update({k: v + _OFF for k, v in _S.TOPICDECK.items()})
+SETS += _S.SETS
+SAQ += _S.SAQ
+WATCH = WATCH.rstrip("\n") + "\n" + _re.sub(r"\(deck (\d+)\)", lambda m: f"(deck {int(m.group(1)) + _OFF})",
+                                           _S.WATCH.split("\n\n", 2)[2])
+_cheat = [dict(c) for c in _review.CHEAT[DIR]]
+for c in _S.GUIDE["cheat"]:
+    same = next((x for x in _cheat if x["title"] == c["title"] and x["kind"] == c["kind"]), None)
+    if same and c["kind"] == "list": same["items"] = same["items"] + c["items"]
+    else: _cheat.append(c)
+_review.CHEAT[DIR] = _cheat
