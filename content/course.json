@@ -23,6 +23,15 @@
       "blurb": "Nation vs. country, how Israel became a nation before it had a country, the 2026 election results and every party, and what Chanukah teaches about Jewish identity today.",
       "learnMix": true,
       "recall": true
+    },
+    {
+      "id": "u3",
+      "dir": "unit-03-sinai-to-shoftim",
+      "label": "Midterm topics",
+      "title": "Sinai to the Shoftim",
+      "blurb": "The midterm topics after Lesson 2.3: Matan Torah and the Golden Calf, the rock, the 12 spies, Yehoshua and the conquest, every judge in Shoftim, and how to compare leaders.",
+      "learnMix": true,
+      "recall": true
     }
   ],
   "midterm": {
@@ -31,17 +40,19 @@
     "mins": 120,
     "mc": 45,
     "mcPer": {
-      "u1": 33,
-      "u2": 12
+      "u1": 20,
+      "u2": 10,
+      "u3": 15
     },
     "saq": 10,
     "units": [
       "u1",
-      "u2"
+      "u2",
+      "u3"
     ],
     "format": "45 multiple choice and 10 hard short answers",
     "note": "Like Test 1: expect to use evidence and apply ideas, not repeat definitions. Short answers: 2 to 4 sentences each, with specific evidence.",
-    "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Which units are covered: VERIFY.",
+    "verify": "Date and time from David (Wed Dec 16, 12:30). Format from David: 40-50 multiple choice plus about 10 hard short answers. Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Topics: the 15-topic list in David's class notes.",
     "extraTime": "Extended time: until 3:30 (+50%) or 4:30 (+100%)",
     "cheat": [
       {
@@ -52,10 +63,11 @@
           "\"Strongest\" answer, not just a plausible one; watch for overgeneralizing words",
           "Claims about data: ask what else could explain it (more reporting, a small sample)",
           "Israel's government: 120 seats, 61 to govern, 3.25% threshold, the president's role",
-          "Short answers: 3-4 sentences, a clear position, one specific example (Avraham, the covenant, Egypt)"
+          "Short answers: 3-4 sentences, a clear position, one specific example (Avraham, the covenant, Egypt)",
+          "Be able to compare and contrast leaders: Avraham, Moshe, Aharon, Yehoshua, the Shoftim"
         ]
       }
     ],
-    "scope": "Units 1 and 2: Avraham and the covenant, the family tree, Egypt from family to people to nation, antisemitism and evaluating claims, Israel's government and the 2026 election, nation vs. country, Rosh Hashanah and Chanukah (exact units: VERIFY)."
+    "scope": "The 15 midterm topics from class: Avraham and the beginning of Jewish history, the covenant, Egypt, antisemitism, Rosh Hashanah, Israel's elections, nationhood, the Exodus, the giving of the Torah, the Golden Calf, the 12 spies, the rock, Yehoshua, the period of the Shoftim (each judge), and leadership (compare and contrast leaders)."
   }
 }

@@ -279,6 +279,7 @@
   "Nation and country": 1,
   "Election": 2,
   "Parties": 3,
-  "Chanukah": 4
+  "Chanukah": 4,
+  "Current events": 5
  }
 }

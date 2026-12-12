@@ -233,6 +233,22 @@ DECKS = [
      "Shared practice holds a nation together across borders.")),
   ]),
  ]),
+ ("From Class: The Middle East Today", "Your class notes also covered warning signs that a country has become unsafe, why Iran blames America and Israel, and what impeachment means.", [
+  ("Current events from class", "Small points from class discussions; each could still be a multiple-choice question.", [
+   ("Embassy warning signs", "When a country turns dangerous, US embassies watch for danger, evacuate Americans and tell people not to travel there.", "Get out, stay out.",
+    ("The US evacuates Americans from a country and warns people not to travel there. What does this signal?", "The country has become unsafe",
+     [("The US is about to take it over", "Evacuating isn't taking over."), ("Elections are coming there", "That isn't what the warning means."), ("The country joined a US alliance", "Allies don't get evacuation warnings.")],
+     "These actions are real warning signs that a place is no longer safe.")),
+   ("Iran vs. westernization", "Your notes: Iran holds fundamentalist Islamic views, like Afghanistan, while most of the Middle East is moving toward westernization and moderation.", "Against the trend.",
+    ("Per your class notes, why does Iran blame America and Israel?", "They stand for democracy",
+     [("They are both Muslim countries", "Neither is."), ("They both border Iran", "Neither does."), ("They support fundamentalism", "Your notes say the opposite.")],
+     "America is the standard of democracy; Israel is the only democracy in the Middle East.")),
+   ("Impeachment", "A formal accusation of wrongdoing; removing a leader from office needs much more evidence and is a big deal.", "Accused, not removed.",
+    ("A leader is impeached but stays in office. How is that possible?", "Accused, but not removed",
+     [("Impeachment always removes a leader", "Impeachment is only the accusation."), ("He resigned and was re-elected", "That isn't what happened."), ("The vote was a tie in the Knesset", "No such rule in your notes.")],
+     "Impeachment is not the same as removal.")),
+  ]),
+ ]),
 ]
 
 GUIDE = {
@@ -252,7 +268,7 @@ GUIDE = {
  ],
 }
 
-TOPICDECK = {"Nation and country": 1, "Election": 2, "Parties": 3, "Chanukah": 4}
+TOPICDECK = {"Nation and country": 1, "Election": 2, "Parties": 3, "Chanukah": 4, "Current events": 5}
 
 SETS = [("Practice Set: after Test 1", [
  ("Nation and country", "Which statement is best supported by your paper's three sources?", "A people can be a nation with no land",

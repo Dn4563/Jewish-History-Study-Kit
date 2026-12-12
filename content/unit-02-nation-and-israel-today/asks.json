@@ -1027,5 +1027,68 @@
    ],
    "exp": "Shared practice holds a nation together across borders."
   }
+ ],
+ "Embassy warning signs": [
+  {
+   "q": "The US evacuates Americans from a country and warns people not to travel there. What does this signal?",
+   "right": "The country has become unsafe",
+   "wrong": [
+    [
+     "The US is about to take it over",
+     "Evacuating isn't taking over."
+    ],
+    [
+     "Elections are coming there",
+     "That isn't what the warning means."
+    ],
+    [
+     "The country joined a US alliance",
+     "Allies don't get evacuation warnings."
+    ]
+   ],
+   "exp": "These actions are real warning signs that a place is no longer safe."
+  }
+ ],
+ "Iran vs. westernization": [
+  {
+   "q": "Per your class notes, why does Iran blame America and Israel?",
+   "right": "They stand for democracy",
+   "wrong": [
+    [
+     "They are both Muslim countries",
+     "Neither is."
+    ],
+    [
+     "They both border Iran",
+     "Neither does."
+    ],
+    [
+     "They support fundamentalism",
+     "Your notes say the opposite."
+    ]
+   ],
+   "exp": "America is the standard of democracy; Israel is the only democracy in the Middle East."
+  }
+ ],
+ "Impeachment": [
+  {
+   "q": "A leader is impeached but stays in office. How is that possible?",
+   "right": "Accused, but not removed",
+   "wrong": [
+    [
+     "Impeachment always removes a leader",
+     "Impeachment is only the accusation."
+    ],
+    [
+     "He resigned and was re-elected",
+     "That isn't what happened."
+    ],
+    [
+     "The vote was a tie in the Knesset",
+     "No such rule in your notes."
+    ]
+   ],
+   "exp": "Impeachment is not the same as removal."
+  }
  ]
 }

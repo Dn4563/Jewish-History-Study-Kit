@@ -132,3 +132,17 @@
 | 'Don't hide' message | The article's title urges Jews not to hide who they are, which matters more as antisemitism rises in the United States and around the world. | Stay visible. |
 | The cost of being visible | Wearing a kippah or a Star of David can make someone a target, and some worry about their social life at school, their jobs, or arguments about Israel. | Real risks. |
 | Holidays and nationhood | Rituals like lighting the menorah on the same nights turn history into lived experience and link Jews around the world, keeping a shared identity alive across many countries. | Same nights, everywhere. |
+
+# Deck 5: From Class: The Middle East Today
+
+> Your class notes also covered warning signs that a country has become unsafe, why Iran blames America and Israel, and what impeachment means.
+
+## Current events from class
+
+> Small points from class discussions; each could still be a multiple-choice question.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Embassy warning signs | When a country turns dangerous, US embassies watch for danger, evacuate Americans and tell people not to travel there. | Get out, stay out. |
+| Iran vs. westernization | Your notes: Iran holds fundamentalist Islamic views, like Afghanistan, while most of the Middle East is moving toward westernization and moderation. | Against the trend. |
+| Impeachment | A formal accusation of wrongdoing; removing a leader from office needs much more evidence and is a big deal. | Accused, not removed. |
